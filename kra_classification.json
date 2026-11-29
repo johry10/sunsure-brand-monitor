@@ -1,9 +1,9 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 600,
+  "total_articles": 601,
   "press_releases": {
-    "unique_count": 229,
-    "total_pickups": 295,
+    "unique_count": 230,
+    "total_pickups": 296,
     "avg_pickups_per_release": 1.3,
     "clusters": [
       {
@@ -336,9 +336,17 @@
         ]
       },
       {
-        "representative_title": "Ingrid Capacity enters German battery storage market with 200 MW partnership - ESS News",
+        "representative_title": "Sunsure Energy Signs PPA with Bisleri International to Supply Solar Power to its Sahibabad Plant - Energetica India Magazine",
         "pickups": 1,
-        "date": "2025-11-26",
+        "date": "2025-11-27",
+        "outlets": [
+          "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Peak Energy to supply up to 4.75 GWh of sodium-ion batteries to Jupiter Power - ESS News",
+        "pickups": 1,
+        "date": "2025-11-13",
         "outlets": [
           "ESS News"
         ]
@@ -352,11 +360,11 @@
         ]
       },
       {
-        "representative_title": "Sunsure Energy Signs PPA with Bisleri International to Supply Solar Power to its Sahibabad Plant - Energetica India Magazine",
+        "representative_title": "Ingrid Capacity enters German battery storage market with 200 MW partnership - ESS News",
         "pickups": 1,
-        "date": "2025-11-27",
+        "date": "2025-11-26",
         "outlets": [
-          "Energetica India Magazine"
+          "ESS News"
         ]
       },
       {
@@ -373,14 +381,6 @@
         "date": "2025-11-12",
         "outlets": [
           "VCCircle"
-        ]
-      },
-      {
-        "representative_title": "Peak Energy to supply up to 4.75 GWh of sodium-ion batteries to Jupiter Power - ESS News",
-        "pickups": 1,
-        "date": "2025-11-13",
-        "outlets": [
-          "ESS News"
         ]
       },
       {
@@ -504,6 +504,14 @@
         ]
       },
       {
+        "representative_title": "Waaree Energy Storage Solutions raises funding for 20 GWh lithium-ion cell and battery pack manufacturing facility - ESS News",
+        "pickups": 1,
+        "date": "2026-01-05",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "Ibere\u00f3lica announces three energy storage projects in Chile totaling 6.3 GWh - ESS News",
         "pickups": 1,
         "date": "2026-01-14",
@@ -523,14 +531,6 @@
         "representative_title": "TheStorage launches its first industrial-scale sand-based heat storage system - ESS News",
         "pickups": 1,
         "date": "2026-01-30",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
-        "representative_title": "Waaree Energy Storage Solutions raises funding for 20 GWh lithium-ion cell and battery pack manufacturing facility - ESS News",
-        "pickups": 1,
-        "date": "2026-01-05",
         "outlets": [
           "ESS News"
         ]
@@ -672,6 +672,14 @@
         ]
       },
       {
+        "representative_title": "Sunsure Energy Signs PPAs with Daeseung Autoparts and Ilgahng Automotive - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-03-07",
+        "outlets": [
+          "Energetica India Magazine"
+        ]
+      },
+      {
         "representative_title": "Sunsure Energy signs solar PPAs with Daeseung Group firms in Tamil Nadu - ET Auto",
         "pickups": 1,
         "date": "2026-03-08",
@@ -680,9 +688,33 @@
         ]
       },
       {
+        "representative_title": "Sunsure secures US$65.6 million debt to fund 242MWp solar portfolio in India - PV Tech",
+        "pickups": 1,
+        "date": "2026-03-17",
+        "outlets": [
+          "PV Tech"
+        ]
+      },
+      {
         "representative_title": "LGE India Signs PPAs with Hinduja Renewables and Sunsure Energy to Procure 20.8 MWp Solar Power - Energetica India Magazine",
         "pickups": 1,
         "date": "2026-03-26",
+        "outlets": [
+          "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Sunsure Energy, JAKSON Engineering ink solar PPA for green power supply - ET EnergyWorld",
+        "pickups": 1,
+        "date": "2026-03-20",
+        "outlets": [
+          "ET EnergyWorld"
+        ]
+      },
+      {
+        "representative_title": "UltraTech Cement to Procure Captive Solar Power from Sunsure\u2019s 14 MW Project in Maharashtra - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-03-12",
         "outlets": [
           "Energetica India Magazine"
         ]
@@ -704,43 +736,11 @@
         ]
       },
       {
-        "representative_title": "Sunsure Energy, JAKSON Engineering ink solar PPA for green power supply - ET EnergyWorld",
-        "pickups": 1,
-        "date": "2026-03-20",
-        "outlets": [
-          "ET EnergyWorld"
-        ]
-      },
-      {
-        "representative_title": "UltraTech Cement to Procure Captive Solar Power from Sunsure\u2019s 14 MW Project in Maharashtra - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-03-12",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
-        "representative_title": "Sunsure Energy Signs PPAs with Daeseung Autoparts and Ilgahng Automotive - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-03-07",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
         "representative_title": "UltraTech Cement Limited to acquire 26.18% stake in Sunsure Solarpark Seven - CNBC TV18",
         "pickups": 1,
         "date": "2026-03-18",
         "outlets": [
           "CNBC TV18"
-        ]
-      },
-      {
-        "representative_title": "Sunsure secures US$65.6 million debt to fund 242MWp solar portfolio in India - PV Tech",
-        "pickups": 1,
-        "date": "2026-03-17",
-        "outlets": [
-          "PV Tech"
         ]
       },
       {
@@ -949,6 +949,14 @@
         "date": "2026-04-07",
         "outlets": [
           "PR Newswire"
+        ]
+      },
+      {
+        "representative_title": "Key takeaways from ESIE 2026 (Pt 1): China storage enters a more disciplined growth phase - ESS News",
+        "pickups": 1,
+        "date": "2026-04-10",
+        "outlets": [
+          "ESS News"
         ]
       },
       {
@@ -1192,19 +1200,19 @@
         ]
       },
       {
-        "representative_title": "Suzlon Bags First 105 MW Order for New 5 MW S175 Wind Turbine from Sunsure Energy - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-06-30",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
         "representative_title": "5.9 GW Order Book: Stock Below Rs 60 Secures 105 MW Order for Newly Launched 5 MW Wind Turbine - Dalal Street Investment Journal",
         "pickups": 1,
         "date": "2026-06-30",
         "outlets": [
           "Dalal Street Investment Journal"
+        ]
+      },
+      {
+        "representative_title": "Suzlon Bags First 105 MW Order for New 5 MW S175 Wind Turbine from Sunsure Energy - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-06-30",
+        "outlets": [
+          "Energetica India Magazine"
         ]
       },
       {
@@ -1512,6 +1520,14 @@
         ]
       },
       {
+        "representative_title": "Crossboundary Energy Launches Africa\u2019s First Solar-BESS Baseload Facility For Kamoa Copper - SolarQuarter",
+        "pickups": 1,
+        "date": "2026-08-26",
+        "outlets": [
+          "SolarQuarter"
+        ]
+      },
+      {
         "representative_title": "Scatec completes 'Africa's largest' solar-plus-storage Obelisk project, adding 200 MWh of BESS - Energy Storage - ESS News",
         "pickups": 1,
         "date": "2026-08-13",
@@ -1549,14 +1565,6 @@
         "date": "2026-08-20",
         "outlets": [
           "ESS News"
-        ]
-      },
-      {
-        "representative_title": "Crossboundary Energy Launches Africa\u2019s First Solar-BESS Baseload Facility For Kamoa Copper - SolarQuarter",
-        "pickups": 1,
-        "date": "2026-08-26",
-        "outlets": [
-          "SolarQuarter"
         ]
       },
       {
@@ -1921,6 +1929,12 @@
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2ZtYlJEQm9qTFI4a3V3VDBWQ3dvQ1ZreWVRMHNKN1E3aEdyZFEzc0MzcEgwN1F1cUJzaVBKTWVlTXNVYjJGY1l3S3J0a19OTFdQTWFTTkREclcyTlZaeFJMR1h6T0h0elREVjJHaTRsVGN0UHU1SkZaNmVHTlZFdkFyVGo2SFZRR0lkekhZRlNydDNLN3hGa0xEU2JmWGl1?oc=5"
       },
       {
+        "title": "Amazon commits fresh $7 billion in India for green energy - The Times of India",
+        "source": "The Times of India",
+        "date": "2026-11-18",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzZ3c05vSml0RDFpb0pNZDhDWHhoUGlaTDNrLUFzaGplaXpERThQMTV1RnpRYjY5emRoeVV2N3ZIZFRIdnJfV1dORlU2X21kZDA2MkpHTkRWNVptWWNXeUJGN2tJUmRfclExOGk5Z3JQTHVPY2dmLWdYS2stdHYxYUZ0ZXhnNHFxVFZGYTFVLUdReGVOc1F3aHFKYXMzaEJfUWJVZzBZb1ZVYkhDLVNiM2hFNGdnbE9KUldMN3M3alZUbk1yVFd2MnBPSjZpeVd6ZmhCTGdBQmp5UdIB3wFBVV95cUxQMk14VWNUN3NSVjNwdFduR0lyX1FmQUotWEVjM1hxblVmZnN3Mm1xSlNBcTFTT0RxU1VhVUZMMHVnZWZDdlgwU29FNGZmT0wtWlVNa0Rka3ZyeE5VMHNQTDBBWkRrOHBTZldfdFhsNEh1eHJlNEh5cDE2OFRtRjRLVGlmY3JWSVJDV3dPUk1qYnpSekk4djVEcFEyaTNsNi1WUU5fdGFVTXNlOFRFMDM5RVJqVnpvYTgxQ3pwdUFRN3QwTkJQWjVUd2ozY1JhVmdwMHMxdERTWXc1ejZGSWww?oc=5"
+      },
+      {
         "title": "Amazon plans US$7 billion investment in Indian solar, wind projects by 2030 - PV Tech",
         "source": "PV Tech",
         "date": "2026-11-18",
@@ -1943,12 +1957,6 @@
         "source": "https://www.mvapulse.com/",
         "date": "2026-11-18",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaDU1cXgwdXR6VU91T2ZkWWo0YkFSQVR1RlFEOVdPbGc2MmpfendwY1l5RXZSYnpyVDhUeWJrdDFwOFhOeFBMN093WjZ5MDd2emxPREYxaHM5SDI1c0E4aG85NXlISmVPcjhjYmNHZGttSkVVZjRULWJ0c0NxVHFqYVV3RDI4MlR5SHdtTWNVdURFZG5DR0dOVmRB?oc=5"
-      },
-      {
-        "title": "Amazon commits fresh $7 billion in India for green energy - The Times of India",
-        "source": "The Times of India",
-        "date": "2026-11-17",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzZ3c05vSml0RDFpb0pNZDhDWHhoUGlaTDNrLUFzaGplaXpERThQMTV1RnpRYjY5emRoeVV2N3ZIZFRIdnJfV1dORlU2X21kZDA2MkpHTkRWNVptWWNXeUJGN2tJUmRfclExOGk5Z3JQTHVPY2dmLWdYS2stdHYxYUZ0ZXhnNHFxVFZGYTFVLUdReGVOc1F3aHFKYXMzaEJfUWJVZzBZb1ZVYkhDLVNiM2hFNGdnbE9KUldMN3M3alZUbk1yVFd2MnBPSjZpeVd6ZmhCTGdBQmp5UdIB3wFBVV95cUxQMk14VWNUN3NSVjNwdFduR0lyX1FmQUotWEVjM1hxblVmZnN3Mm1xSlNBcTFTT0RxU1VhVUZMMHVnZWZDdlgwU29FNGZmT0wtWlVNa0Rka3ZyeE5VMHNQTDBBWkRrOHBTZldfdFhsNEh1eHJlNEh5cDE2OFRtRjRLVGlmY3JWSVJDV3dPUk1qYnpSekk4djVEcFEyaTNsNi1WUU5fdGFVTXNlOFRFMDM5RVJqVnpvYTgxQ3pwdUFRN3QwTkJQWjVUd2ozY1JhVmdwMHMxdERTWXc1ejZGSWww?oc=5"
       },
       {
         "title": "Indian Green Energy Stocks Recover on Positive Market News - https://www.mvapulse.com/",
@@ -1999,16 +2007,16 @@
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMHdXazZvMWVoemczLUtrS3R6aW81SVY0V3h1ekVTMUJ4YXMxSWdabUwzX3oxM0pkSW4xR1U5T0JhRnU5X3FzNExKLTlMYUUzb05aRER4UjNBdHY5Qmw3UjlmQmpyMHZ1OGc1TTRoQTZPNmdIeHNROWxvTjJjeDlQcVdHQ3gyUHhDT2R0cDdJOENFVmlTT3Y4OXFtNFFkVjk3UXF3WlkxNGRMcHZMWUhUaDRKY3BDQQ?oc=5"
       },
       {
-        "title": "Amazon\u2019s India Clean Energy Projects Could Power 3.5 Million Homes a Year: Where Are They? - NiftyTrader",
-        "source": "NiftyTrader",
-        "date": "2026-11-17",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Tc0ZHTkIxTDZDNnZIUlVYOTNuSHUtU25YSEZzXzFHWkpIOTlUNWg4V1g3elpRTzlIcVpFS19DUVJFRHpUZ3QzaFdHUDUwRE9XdG9QMkVyT2hCVUVJQzNRNjBtcDZKWS12VGZWWk5UT3ZLdHhjQjFRbFRGZw?oc=5"
-      },
-      {
         "title": "Amazon Renewable Energy: $7 Billion India Investment by 2030 - Construction Review",
         "source": "Construction Review",
         "date": "2026-11-17",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTm14MTBnSEtaVGFoT19QMGVDVzJwcmpIa29XcHdMSXZwUTRRbVUtVVhJdmVJUWpFd0Y2enNiWjEyd0tGYi04T3R6SFdoZmpZUko4MnJ0NW1qS1JVSG1tRWhxSmE4SVdtOEV3MzI4d3hfTzkzSDJLWlEzNExuN0xqQUJpZlQyVjJEZHowbGo4RHR6SXZjVmRzZ3dUYno?oc=5"
+      },
+      {
+        "title": "Amazon\u2019s India Clean Energy Projects Could Power 3.5 Million Homes a Year: Where Are They? - NiftyTrader",
+        "source": "NiftyTrader",
+        "date": "2026-11-17",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Tc0ZHTkIxTDZDNnZIUlVYOTNuSHUtU25YSEZzXzFHWkpIOTlUNWg4V1g3elpRTzlIcVpFS19DUVJFRHpUZ3QzaFdHUDUwRE9XdG9QMkVyT2hCVUVJQzNRNjBtcDZKWS12VGZWWk5UT3ZLdHhjQjFRbFRGZw?oc=5"
       },
       {
         "title": "Amazon to invest $7 billion in renewable energy in India - Reuters",
@@ -2263,6 +2271,12 @@
         "url": "https://renewablesnow.com/news/evonith-steel-to-power-maharashtra-ops-with-solar-from-sunsure-1302937/"
       },
       {
+        "title": "Buzzing stocks for Tuesday: HCL Tech, Nazara, Bank of India, TD Power, Juniper Green, Airflow Rail, Globus Power, Vikran Engg, Minda Corp, ARSS Infra Ceigall India, IRCON - TradingView",
+        "source": "TradingView",
+        "date": "2026-10-12",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRjJ2QTQySmRQYklKQlhJcVowbWZXTXBOQzJ6UWhobk5kVHpwSU00QmE1NGQ3dFBSVXVTeXRjdmctYmpKVlp3Sm05Zl9LOTlMejExZWJWZk8xSk5NTzVNcS1oZVlJRnRzb1RxSE9CeUlKNW1pWXQxM3hTcDd0R1RfVGxib1lvQVJiVjFYX1I0bFhzMlJfTk94dmQ2WGZrRzREY01LMkxwV1BvYkFEUjBiSEJBcGhlclltTzdSNmExQ3A5YmpYVHlJZmdxWjZtQVpCcWFRekRBRWdRQlRmNnl6aFpxd3RLcF9qZFN0a3BzOEVyTDJkSmVTdi0yb2xZWDJLMjBEOW1nRHFiM0Y2anJjRV80RnJuNzkzeV9oMmdQOGsyOHVNYmZNdDlNcGlqZDVVQWtpTFhneVBwOTN0?oc=5"
+      },
+      {
         "title": "Andhra Pradesh targets \u20b950,000 crore for Orvakal hub - Manufacturing Today India",
         "source": "Manufacturing Today India",
         "date": "2026-10-12",
@@ -2273,12 +2287,6 @@
         "source": "Manufacturing Today India",
         "date": "2026-10-12",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSjNBcTJENTcteXB1UmVlYTdKckFSYjBRNmxNZUppMWp4UFlrQXdzQjBWLWRwRnR5THlRalFDbC03RUV4SzQ0NVIzZTNOVWNmQzVuOWt3enZUTC0xYThOZ2trODhyMkUzVDhMb215aUp4RkdMcWVXRDRpTFhPdmc3NWhmWUd0N1JJT1I3em1XbGhIWmVyNmJjMGJ4YzFhdG5pZnJ5SkNOS1d4UVlv?oc=5"
-      },
-      {
-        "title": "Buzzing stocks for Tuesday: HCL Tech, Nazara, Bank of India, TD Power, Juniper Green, Airflow Rail, Globus Power, Vikran Engg, Minda Corp, ARSS Infra Ceigall India, IRCON - TradingView",
-        "source": "TradingView",
-        "date": "2026-10-12",
-        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRjJ2QTQySmRQYklKQlhJcVowbWZXTXBOQzJ6UWhobk5kVHpwSU00QmE1NGQ3dFBSVXVTeXRjdmctYmpKVlp3Sm05Zl9LOTlMejExZWJWZk8xSk5NTzVNcS1oZVlJRnRzb1RxSE9CeUlKNW1pWXQxM3hTcDd0R1RfVGxib1lvQVJiVjFYX1I0bFhzMlJfTk94dmQ2WGZrRzREY01LMkxwV1BvYkFEUjBiSEJBcGhlclltTzdSNmExQ3A5YmpYVHlJZmdxWjZtQVpCcWFRekRBRWdRQlRmNnl6aFpxd3RLcF9qZFN0a3BzOEVyTDJkSmVTdi0yb2xZWDJLMjBEOW1nRHFiM0Y2anJjRV80RnJuNzkzeV9oMmdQOGsyOHVNYmZNdDlNcGlqZDVVQWtpTFhneVBwOTN0?oc=5"
       },
       {
         "title": "Atlas Copco Showcases Energy Recovery Solutions at Boiler India 2026 - Construction World",
@@ -2845,10 +2853,10 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWW11MG5GWnZtaUx2XzVES1VtMERwQUU2RWM2SDFZQ0QxTUIzRXJCT3ZUakNGNUZKOVphVndJYUYtVnNmSHNTN2k1VlpxZmxucW5kSEIzY0RBNndndlVScTNIRm1kb3g2T012M0pqTjFJNGo0b1B5b2J5djUxUk03X2FEZUoxNXc?oc=5"
       },
       {
-        "title": "Suzlon 3 MW Platform Sales Reach Nearly 9 GW With a New 195 MW Order From Sunsure Energy - SMEStreet",
-        "source": "SMEStreet",
+        "title": "Suzlon 3 MW platform sales reach nearly 9 GW with a new 195 MW order from Sunsure Energy - Passionate In Marketing",
+        "source": "Passionate In Marketing",
         "date": "2026-05-22",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU05pY2xqeHZ4dGRMRDhEUWhJXzFudUo4NDR6ZjBBTVJxQXUxRFBpSTBMMjFaREd5ZTI4ck9XT3dMelNNakRpemZjV0pPMlZydnNYZXBaS0NUajhiSWxWb0h2eF9IcFlkODJWQS1kalRyVmc2cUtoVnlQaDBXaXNISzd1WWJzaktsTGxuNFpCNHlNM2UyZ2Ztb0MtdTdJVFJ0VXVmdXgxUW0wUEZkel8zMUN0dDZ2akVvZTQ5UVFHaWZZYzFl0gHEAUFVX3lxTE1TTmljbGp4dnh0ZExEOERRaElfMW51Sjg0NHpmMEFNUnFBdTFEUGlJMEwyMVpER3llMjhyT1dPd0x6U01qRGl6ZmNXSk8yVnJ2c1hlcFpLQ1RqOGJJbFZvSHZ4X0hwWWQ4MlZBLWRqVHJWZzZxS2hWeVBoMFdpc0hLN3VZYnNqS2xMbG40WkI0eU0zZTJnZm1vQy11N0lUUnRVdWZ1eDFRbTBQRmR6XzMxQ3R0NnZqRW9lNDlRUUdpZlljMWU?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2dLUnFnR2xOdmZvT3VXbHpMUTVYcllrRmJiazZUQWstT0FKTm1MU2VzeF83ZVZWSkRDcUphbGZlOWpzXzMwY1J1R3JrcFpwNFV4Y3RQdk1GcU94T2N1TzhtUi00RGpwbURuQzRZdUI5dWZycktsR3AycGM2YXNOYU9TUGgtX0lJcnkyNUVZdHR0SmNsSTNZV0xHbk5na3loVy1CS0RoVUotZl8xaC1wQUFHU0c0bzd4dU1hWFpnR3RpUlAxWXc?oc=5"
       },
       {
         "title": "Suzlon Share Price Target 2026: Renewable energy giant's MW platform sales reach 9 GW with fresh order from Sunsure Energy - Time to buy stock? - ET Now",
@@ -2857,10 +2865,10 @@
         "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRm9peWxIeGFhazliakpSYUdwUGtoY1FzQks0X0lYc0puOEtodzN6azI0S0hmaUNIamlKb0FVbXZkbHNIZ3ZRTEJ1Mk5lRWZ5T2xNNTB6c2NYTEZnclM2VENYcHdmYmduMHFFdlZRVTBXa1FIN29xaDVwdjZ5UzBMSW9ONmp2QzcyNk1QUWxEX0FOTUlhTWZqbi1Bc1NPTkwxbmQybGVlVk12Wm55NXQ4emNjMzh3aHNxaFVmT3piWHF2R2NNeHFuSEdqTXdKc3k0MmJ1aUVhMmVWdktNVHFKZ2tFWXRuZGNmWUJJVHVVa2NPb1pOMzV1ek1ydmJUbVFublJtU0lDN25EZFBSc3c2V2lDMGg2bzItZ0HSAZ8CQVVfeXFMTzBTWnBRWFZjeHBBQ1gxU3NqSkZQQUl3SXd6ZkEtZDhuTTg5STRwXzRiTkN3VEE5eHZYa0ZyTUhKeVVXSHhIbm5OeDNFTGFnakp3cHI5SUswSU9zejNYc0VXaDZPX3c0dVZVWWIzYVpndkJQSktYUzQtSW12SFpoZWhYbXZYV1BwSlhQYnEzNGNlcDZXNlVzQmN4UVc1S242NUlYLWZqNVRPaFE3dXZUaVBoWlRHNzJDSV9xcDNMdGxGMVFDQkxhLTZ2SHFGUkl0cW9uZUJNdlNRaGQ3dk91Wno5MWp1RDh4ZkZWM2FLQldtZm53Vm1rVXQ4RGZnNDNyQ0JtVkJUeklCSEdFNUVMdmpzNXBfUHpHbVZPQTM4cWM?oc=5"
       },
       {
-        "title": "Suzlon 3 MW platform sales reach nearly 9 GW with a new 195 MW order from Sunsure Energy - Passionate In Marketing",
-        "source": "Passionate In Marketing",
+        "title": "Suzlon 3 MW Platform Sales Reach Nearly 9 GW With a New 195 MW Order From Sunsure Energy - SMEStreet",
+        "source": "SMEStreet",
         "date": "2026-05-22",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2dLUnFnR2xOdmZvT3VXbHpMUTVYcllrRmJiazZUQWstT0FKTm1MU2VzeF83ZVZWSkRDcUphbGZlOWpzXzMwY1J1R3JrcFpwNFV4Y3RQdk1GcU94T2N1TzhtUi00RGpwbURuQzRZdUI5dWZycktsR3AycGM2YXNOYU9TUGgtX0lJcnkyNUVZdHR0SmNsSTNZV0xHbk5na3loVy1CS0RoVUotZl8xaC1wQUFHU0c0bzd4dU1hWFpnR3RpUlAxWXc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU05pY2xqeHZ4dGRMRDhEUWhJXzFudUo4NDR6ZjBBTVJxQXUxRFBpSTBMMjFaREd5ZTI4ck9XT3dMelNNakRpemZjV0pPMlZydnNYZXBaS0NUajhiSWxWb0h2eF9IcFlkODJWQS1kalRyVmc2cUtoVnlQaDBXaXNISzd1WWJzaktsTGxuNFpCNHlNM2UyZ2Ztb0MtdTdJVFJ0VXVmdXgxUW0wUEZkel8zMUN0dDZ2akVvZTQ5UVFHaWZZYzFl0gHEAUFVX3lxTE1TTmljbGp4dnh0ZExEOERRaElfMW51Sjg0NHpmMEFNUnFBdTFEUGlJMEwyMVpER3llMjhyT1dPd0x6U01qRGl6ZmNXSk8yVnJ2c1hlcFpLQ1RqOGJJbFZvSHZ4X0hwWWQ4MlZBLWRqVHJWZzZxS2hWeVBoMFdpc0hLN3VZYnNqS2xMbG40WkI0eU0zZTJnZm1vQy11N0lUUnRVdWZ1eDFRbTBQRmR6XzMxQ3R0NnZqRW9lNDlRUUdpZlljMWU?oc=5"
       },
       {
         "title": "Green Energy Stock Jumps After Securing 195 MW Order From Sunsure Energy By Trade Brains - Investing.com India",
@@ -3661,16 +3669,16 @@
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BQl9HNFNTWEd3S3MxN3RuTXVGNHZFMDc5bElja0M0aHhEcUJTN195bklrUHF1aUZEaFdMSi0tZkw4V2ZidFJ3c1VzZ1ZqUzJSLXBVbGFERnRtTXM0eW4xVV9CSGhvUXRJREJpUVRqWDY5cF9oenFxUDhNbw?oc=5"
       },
       {
-        "title": "Large-scale energy storage gets a boost in Germany with surprise regulation support - ESS News",
-        "source": "ESS News",
-        "date": "2025-11-17",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1BCVjJ2UmtUTGxaWmFsVFg3R0Z6dXJaejE2OE1BWFQ4RlV5cksyOHVGOVJpQ3hzMi03MzMwVTlXWG8wSGRrQ0Q4MVdtaWFMYVF2YXNyQzRFblp1YkQ1T3NMN0RVUzVfdlB6VXRZZXZFMTlDWHUtaGRnaUlKNnFYR3BHTV9BbTBFUFM0LVdSZXd0cVJRVnB6WWM3LWV4cEdTektuWDh1WHM1U21WaDJrV2xZZnFGRlV3LWZMcQ?oc=5"
-      },
-      {
         "title": "3 GW of battery and solar projects in UK move ahead - Energy Storage - ESS News",
         "source": "ESS News",
         "date": "2025-11-17",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcVBuWlFEenZSY0h4TDZNd01TWWdNYUpNUEMtZUFRRDJvYW9ORGVjVjZ0Z1RRci1saUcyMVdab0psTkwyRE5rQXhCbEV3YTZHU1drTmhMRVRCclpiZUoyNGhLenpqUWpDemFodFNKM3VVekYzQk85bkc2LXpzUG1pdVkwM0lEckJoU2RUQTgyWjY1UQ?oc=5"
+      },
+      {
+        "title": "Large-scale energy storage gets a boost in Germany with surprise regulation support - ESS News",
+        "source": "ESS News",
+        "date": "2025-11-17",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1BCVjJ2UmtUTGxaWmFsVFg3R0Z6dXJaejE2OE1BWFQ4RlV5cksyOHVGOVJpQ3hzMi03MzMwVTlXWG8wSGRrQ0Q4MVdtaWFMYVF2YXNyQzRFblp1YkQ1T3NMN0RVUzVfdlB6VXRZZXZFMTlDWHUtaGRnaUlKNnFYR3BHTV9BbTBFUFM0LVdSZXd0cVJRVnB6WWM3LWV4cEdTektuWDh1WHM1U21WaDJrV2xZZnFGRlV3LWZMcQ?oc=5"
       },
       {
         "title": "India Solar PV News Snippets: India\u2019s Andhra Pradesh To Establish Renewable Energy Manufacturing Zone & More - TaiyangNews",
