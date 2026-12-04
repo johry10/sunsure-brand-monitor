@@ -1,6 +1,6 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 584,
+  "total_articles": 587,
   "press_releases": {
     "unique_count": 226,
     "total_pickups": 288,
@@ -645,6 +645,14 @@
         ]
       },
       {
+        "representative_title": "Bharat Dynamics set to inaugurate two new manufacturing facilities - Business Standard",
+        "pickups": 1,
+        "date": "2026-03-25",
+        "outlets": [
+          "Business Standard"
+        ]
+      },
+      {
         "representative_title": "UltraTech Cement to Procure Captive Solar Power from Sunsure\u2019s 14 MW Project in Maharashtra - Energetica India Magazine",
         "pickups": 1,
         "date": "2026-03-12",
@@ -698,14 +706,6 @@
         "date": "2026-03-18",
         "outlets": [
           "CNBC TV18"
-        ]
-      },
-      {
-        "representative_title": "Bharat Dynamics set to inaugurate two new manufacturing facilities - Business Standard",
-        "pickups": 1,
-        "date": "2026-03-25",
-        "outlets": [
-          "Business Standard"
         ]
       },
       {
@@ -1037,14 +1037,6 @@
         ]
       },
       {
-        "representative_title": "Suzlon Secures 195 Megawatt (MW) Wind Energy Order From Sunsure Energy - Construction World",
-        "pickups": 1,
-        "date": "2026-05-28",
-        "outlets": [
-          "Construction World"
-        ]
-      },
-      {
         "representative_title": "Suzlon Wins 195 MW Sunsure Order; Shares Gain 0.66% - HDFC Sky",
         "pickups": 1,
         "date": "2026-05-22",
@@ -1082,6 +1074,14 @@
         "date": "2026-05-22",
         "outlets": [
           "Business Upturn"
+        ]
+      },
+      {
+        "representative_title": "Suzlon Secures 195 Megawatt (MW) Wind Energy Order From Sunsure Energy - Construction World",
+        "pickups": 1,
+        "date": "2026-05-28",
+        "outlets": [
+          "Construction World"
         ]
       },
       {
@@ -1133,14 +1133,6 @@
         ]
       },
       {
-        "representative_title": "Suzlon Bags Wind Turbine Order from Sunsure Energy - Chemical Industry Digest",
-        "pickups": 1,
-        "date": "2026-06-30",
-        "outlets": [
-          "Chemical Industry Digest"
-        ]
-      },
-      {
         "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
         "pickups": 1,
         "date": "2026-06-30",
@@ -1170,6 +1162,14 @@
         "date": "2026-06-11",
         "outlets": [
           "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Suzlon Bags Wind Turbine Order from Sunsure Energy - Chemical Industry Digest",
+        "pickups": 1,
+        "date": "2026-06-30",
+        "outlets": [
+          "Chemical Industry Digest"
         ]
       },
       {
@@ -1461,6 +1461,14 @@
         ]
       },
       {
+        "representative_title": "EDF power solutions secures PPAs with NV Energy for 400 MW solar-plus-storage project - ESS News",
+        "pickups": 1,
+        "date": "2026-08-20",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "Suzlon secures 250 MW wind order from Torrent Group - Renewable Watch",
         "pickups": 1,
         "date": "2026-08-25",
@@ -1480,14 +1488,6 @@
         "representative_title": "Chiron, Macquarie open platform for 1 GW solar, 500 MW BESS in Italy - Energy Storage - ESS News",
         "pickups": 1,
         "date": "2026-08-03",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
-        "representative_title": "EDF power solutions secures PPAs with NV Energy for 400 MW solar-plus-storage project - ESS News",
-        "pickups": 1,
-        "date": "2026-08-20",
         "outlets": [
           "ESS News"
         ]
@@ -1597,6 +1597,14 @@
         ]
       },
       {
+        "representative_title": "LeSol Group partners with China-based Hefei Pengpai Energy on EV battery management systems - ET Manufacturing",
+        "pickups": 1,
+        "date": "2026-09-09",
+        "outlets": [
+          "ET Manufacturing"
+        ]
+      },
+      {
         "representative_title": "Suzlon Secures First 200 MW Wind Contract From Ayana, S144 Orders Exceed 10 GW - Sahi",
         "pickups": 1,
         "date": "2026-09-08",
@@ -1650,14 +1658,6 @@
         "date": "2026-09-07",
         "outlets": [
           "SolarQuarter"
-        ]
-      },
-      {
-        "representative_title": "LeSol Group partners with China-based Hefei Pengpai Energy on EV battery management systems - ET Manufacturing",
-        "pickups": 1,
-        "date": "2026-09-09",
-        "outlets": [
-          "ET Manufacturing"
         ]
       },
       {
@@ -1867,7 +1867,7 @@
     "articles": []
   },
   "features": {
-    "count": 296,
+    "count": 299,
     "articles": [
       {
         "title": "SPR Auto Technologies (NSE:SHRIPISTON): Has It Completed Solar Energy Investment? - Kalkine India",
@@ -2318,6 +2318,12 @@
         "source": "Saur Energy",
         "date": "2026-09-10",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWphaXlKQ2xoR284OUdSM3lEeW5TcnY2Q0VVSzJwWmFFb010ZW1xQkdELS1RM19BWm5DZDRyR2JpMHY3TVJMeG9qUzJHYlUtOGJ3NGprQ2tZdlQ1WTdoNTRZOEgxcllfUnpMZEdmdWtpUmw3dUxTUUlVZXE5OXFucmRQRzZTa2JfRXVEZnowY3FNVzI3UWpxM1g5Q2FvZS1vYlFQdGc2dVd4aDBEdFE?oc=5"
+      },
+      {
+        "title": "Hystar expects India to become its biggest green hydrogen market in 3 years, says CEO Fredrik Mowill - ET EnergyWorld",
+        "source": "ET EnergyWorld",
+        "date": "2026-09-08",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNGwtR1MxUjJxbHVndjlwREc0Y0szNEVPdWNWcWNFdHdlbHFlcm5OYVA5QjBGTC1zWkExSDdFdXU2YThaZlE2ZXJLWFE2blQ0VGFGNGUwR05wcFdZd29kOW1JVllyeVZ5NjdDYjFtZl84WWFhdUJWSXl4a3BQR01ZNE42amgwQWNEbjNhX2xJV3ZUTHY3SnhmT1pGeGdVcW80QVF4MHpFMHdJWF9IT09MV2k0dFkzT0FtNjk2MUN2cUNUQkl4T2hvNUp1aWZkZXo2bHZhYmh1d3NwcnRJWnNwdzFtZ2Fzd3QyaTBySndrNDV5RFFqUzlGejdWUTXSAYICQVVfeXFMUElSZFZGR2lRUXhUSXprN0pKbEZncVhNUWFPRFMteGZydmt2WmhwUzB5c0U4U1RvSHY3TUxQUnE5cFZkSUNfYU01VG5vanc1T0dsaGZVb3h0YkpERnlJb0Z4bUQzaTRZMjJ5aF9LSFRPM3B4TmJ1LThZS0NLbjJqaUJ6WWdqRmRaSHZsMnF1RGFPZk4xM2NJOHpiV3drNzgxTVJzUUFBaGZXSUJVWEN2WTMwTVk5cVZIVmNqakNaWFpuckRSUlNxMVh5Ni1xcHRwZDd1YmVYUmxZVUQzOS1CV2RYRFJ3bFNPaUlpa2JEbUdYeC1wNmNBYldYM0gwSnZZM3BB?oc=5"
       },
       {
         "title": "Firm and Dispatchable Renewable Energy: The New Industry Standard - https://www.mvapulse.com/",
@@ -2962,16 +2968,16 @@
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnZoS3ZaMzR3M0hPVUFHM3pNNUpwczJiTDJNelEwYnlTWTJRcG5EWFRMNWZzazhZNFoyaXhqZHFaZzVaUEZuRDVMQ0Zrb2ZOMVlHcEJ0TWtpbXZPNFpvbzlnalBTY2dkWjNVS283WjFld01veHVJZ2wwY1NBRHZXeTRvUGFBbG02WWl2TDExMFp5REJqOWpoUGNYekZfdGlnSDlqYg?oc=5"
       },
       {
+        "title": "Ashok Mysore CEO Global Green Grid Data Centers - Veloxx media",
+        "source": "Veloxx media",
+        "date": "2026-04-18",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CVERQTi1DY2JCTjBkX3JVa2p4XzlERGdYVXIteUJsMkxJcmxkbHNTdDllR090MTRRTzltMnN5YTVPNlhyT2ExekxoNVNIZmhxZFJjXw?oc=5"
+      },
+      {
         "title": "RWE withdraws 99.9 MW solar-plus-storage project in UK on grid constraints - ESS News",
         "source": "ESS News",
         "date": "2026-04-16",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOC1mUlRlWE45bFFBYnUweHdEdWlFNHh1MmI0M2hiY3lqZW5lVzhnUXZpdGoyWnMwQTlRcmlBTHNlQ0FMMFRqa2RJOGgwX3pMeVExeGQwZG0yTlhnN08zT0dTT3htUVo5Yjl6cVVqTTBIdnNNMVNNYWZVSWtOMC1qbkNhSmhYTTRmTGFJU0FPa2RXdzdvLU4tUVJQcHYyQWJwM29ENmhpRENLSUlzSzQ4cg?oc=5"
-      },
-      {
-        "title": "LG Electronics India shares rally 8% as shareholder lock-in period ends; what investors need to know - Upstox",
-        "source": "Upstox",
-        "date": "2026-04-15",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZEtQUmVIYmNoUUlQdWxNRll5ZW5idHVIMjh1S2ZjdnQwTzgxbXZOSXAwRW5WU09rWXZVYlV3RHlFeEQtMVp0bDY5eHdsVmZBemt6VlFqNkZFNWNvcWNRNXhEemRCTFgzbUgyOFNDTFNZOXRfZ2s4cVREcDFZMm9iejUxQkhJdkppaVJsN3l5NHlXeXV2bV9IUE54REpabk41UkdhaDltX3RJcGFiYjI0OUF2Q016NzV5X1daeHE4SG9VYzAzM1VqVjJSTWtlUVJXZEs3RHQwMVZ4dVEydm10aTlBdTNoS09ER0pvRjB3?oc=5"
       },
       {
         "title": "Solar Trailblazers: Experts brainstorm on key green energy issues in Maharashtra - Saur Energy",
@@ -2984,6 +2990,12 @@
         "source": "Construction Week India",
         "date": "2026-04-14",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzRkNlpvVE81T1N3MHV0cmplcm5ZaTQ4bklpdm4tVHdFS2NBY3hVQjBGYXdSMWJiZkNHM2MtYmw0VHFnQWZaekhtdnBtVkZtTGlqclU1YjFINUo1RHFHcjdyMGw2T1NYeVItN1dwaWtJZ01kZnV5ZUxUQ2ItSlM5TlVSOF9VOVZFcTlqY0pTY0N2VnEwLXNSdEpqajdUdw?oc=5"
+      },
+      {
+        "title": "LG Electronics India shares rally 8% as shareholder lock-in period ends; what investors need to know - Upstox",
+        "source": "Upstox",
+        "date": "2026-04-14",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZEtQUmVIYmNoUUlQdWxNRll5ZW5idHVIMjh1S2ZjdnQwTzgxbXZOSXAwRW5WU09rWXZVYlV3RHlFeEQtMVp0bDY5eHdsVmZBemt6VlFqNkZFNWNvcWNRNXhEemRCTFgzbUgyOFNDTFNZOXRfZ2s4cVREcDFZMm9iejUxQkhJdkppaVJsN3l5NHlXeXV2bV9IUE54REpabk41UkdhaDltX3RJcGFiYjI0OUF2Q016NzV5X1daeHE4SG9VYzAzM1VqVjJSTWtlUVJXZEs3RHQwMVZ4dVEydm10aTlBdTNoS09ER0pvRjB3?oc=5"
       },
       {
         "title": "How an undersized power conversion system actually affects BESS output - ESS News",
@@ -3362,6 +3374,12 @@
         "source": "ESS News",
         "date": "2026-01-26",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGFwTTB1RlhaZDVoYUYzaFhCTUFoa2JTWnJuT09VSUljeWlQZ2tsdmJRNmVlTE1xTzZkS1FKR1g3ek9lVVhUQjc2M0hJcFV1WVhndXhoMTVnOUtyaG9FbjBCbkhaRXhiVE1RbjIyTG41Z25xYmN3cUtYLVRlelJoT3BvdDg2YmpaMzRTNFBlZExQRDVpN1ZIR0VlVUY?oc=5"
+      },
+      {
+        "title": "Trina Storage and Aer Sol\u00e9ir launch largest BESS project in Italy - ESS News",
+        "source": "ESS News",
+        "date": "2026-01-23",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajdDaFhyMkR6YTVnOU42VzcwbzdCVjBUeDUxZ1ZlQ2g2b3BTaUdUdWlnS3ZmZExYbzcyUlJ3dzQ0TGF2bGQ3QTAxZlA2Mm85ZkhtdUVSWUVMaGRnSlhJSTZMajh2X1VVekZXOG53SGdGRkdDRGlaMlhfdDFESy1VcHcyM1h0SllySC04R2psMWRBdU1PdFUtekxlMDBNS2NvM2QxUQ?oc=5"
       },
       {
         "title": "Trina Storage\u2019s Elementa 2 Pro passes large-scale fire safety and propagation tests - Energy Storage - ESS News",
