@@ -1,9 +1,9 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 605,
+  "total_articles": 608,
   "press_releases": {
-    "unique_count": 229,
-    "total_pickups": 294,
+    "unique_count": 230,
+    "total_pickups": 295,
     "avg_pickups_per_release": 1.3,
     "clusters": [
       {
@@ -79,15 +79,6 @@
         ]
       },
       {
-        "representative_title": "Suzlon bags 105 MW order from Sunsure Energy for newly launched S175 turbine - The Financial Express",
-        "pickups": 3,
-        "date": "2026-06-30",
-        "outlets": [
-          "Business Outreach Magazine",
-          "The Financial Express"
-        ]
-      },
-      {
         "representative_title": "Suzlon bags 105 MW wind energy project from Sunsure Energy - The Economic Times",
         "pickups": 3,
         "date": "2026-06-30",
@@ -104,6 +95,15 @@
         "outlets": [
           "PropNewsTime",
           "Renewable Watch"
+        ]
+      },
+      {
+        "representative_title": "Suzlon bags 105 MW order from Sunsure Energy for newly launched S175 turbine - The Financial Express",
+        "pickups": 3,
+        "date": "2026-06-30",
+        "outlets": [
+          "Business Outreach Magazine",
+          "The Financial Express"
         ]
       },
       {
@@ -296,7 +296,7 @@
         "pickups": 2,
         "date": "2026-10-27",
         "outlets": [
-          "Construction World",
+          "Construction World India",
           "SolarQuarter"
         ]
       },
@@ -544,14 +544,6 @@
         ]
       },
       {
-        "representative_title": "Radiance Renewables raises $100 million from European DFIs - Livemint",
-        "pickups": 1,
-        "date": "2026-02-09",
-        "outlets": [
-          "Livemint"
-        ]
-      },
-      {
         "representative_title": "Indonesia to announce new government regulation to encourage BESS, hydrogen in remote locations - ESS News",
         "pickups": 1,
         "date": "2026-02-11",
@@ -565,6 +557,14 @@
         "date": "2026-02-13",
         "outlets": [
           "ESS News"
+        ]
+      },
+      {
+        "representative_title": "Radiance Renewables raises $100 million from European DFIs - Livemint",
+        "pickups": 1,
+        "date": "2026-02-09",
+        "outlets": [
+          "Livemint"
         ]
       },
       {
@@ -656,14 +656,6 @@
         ]
       },
       {
-        "representative_title": "Sunsure Energy signs solar PPAs with Daeseung Group firms in Tamil Nadu - ET Auto",
-        "pickups": 1,
-        "date": "2026-03-08",
-        "outlets": [
-          "ET Auto"
-        ]
-      },
-      {
         "representative_title": "Sunsure Energy, JAKSON Engineering ink solar PPA for green power supply - ET EnergyWorld",
         "pickups": 1,
         "date": "2026-03-21",
@@ -677,6 +669,14 @@
         "date": "2026-03-12",
         "outlets": [
           "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Sunsure Energy signs solar PPAs with Daeseung Group firms in Tamil Nadu - ET Auto",
+        "pickups": 1,
+        "date": "2026-03-08",
+        "outlets": [
+          "ET Auto"
         ]
       },
       {
@@ -920,6 +920,14 @@
         ]
       },
       {
+        "representative_title": "India's Wonder Cement signs solar power deals with Sunsure Energy - S&P Global",
+        "pickups": 1,
+        "date": "2026-04-09",
+        "outlets": [
+          "S&P Global"
+        ]
+      },
+      {
         "representative_title": "Sunsure Energy Signs Solar Open-Access PPAs to Supply 30 MWp Power to Wonder Cement - Energetica India Magazine",
         "pickups": 1,
         "date": "2026-04-08",
@@ -1040,11 +1048,11 @@
         ]
       },
       {
-        "representative_title": "Suzlon bags 195 MW wind energy order from Sunsure Energy - The Economic Times",
+        "representative_title": "Sunsure and Vikram Solar supply dispute enters arbitration - Solarbytes",
         "pickups": 1,
-        "date": "2026-05-22",
+        "date": "2026-05-08",
         "outlets": [
-          "The Economic Times"
+          "Solarbytes"
         ]
       },
       {
@@ -1053,14 +1061,6 @@
         "date": "2026-05-22",
         "outlets": [
           "HDFC Sky"
-        ]
-      },
-      {
-        "representative_title": "Sunsure and Vikram Solar supply dispute enters arbitration - Solarbytes",
-        "pickups": 1,
-        "date": "2026-05-08",
-        "outlets": [
-          "Solarbytes"
         ]
       },
       {
@@ -1077,6 +1077,14 @@
         "date": "2026-05-07",
         "outlets": [
           "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Suzlon bags 195 MW wind energy order from Sunsure Energy - The Economic Times",
+        "pickups": 1,
+        "date": "2026-05-22",
+        "outlets": [
+          "The Economic Times"
         ]
       },
       {
@@ -1160,14 +1168,6 @@
         ]
       },
       {
-        "representative_title": "UltraTech Cement, India Cements to Procure 29.7 MW Captive Wind Power from Fourth Partner Energy - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-06-11",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
         "representative_title": "Suzlon Energy Rises 2% on Fresh 105 MW Order Win - Equitypandit",
         "pickups": 1,
         "date": "2026-06-30",
@@ -1181,6 +1181,14 @@
         "date": "2026-06-30",
         "outlets": [
           "Dalal Street Investment Journal"
+        ]
+      },
+      {
+        "representative_title": "UltraTech Cement, India Cements to Procure 29.7 MW Captive Wind Power from Fourth Partner Energy - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-06-11",
+        "outlets": [
+          "Energetica India Magazine"
         ]
       },
       {
@@ -1488,9 +1496,9 @@
         ]
       },
       {
-        "representative_title": "Risen Energy signs Ukraine solar-plus-storage MoUs covering 200 MWh - ESS News",
+        "representative_title": "Scatec completes 'Africa's largest' solar-plus-storage Obelisk project, adding 200 MWh of BESS - Energy Storage - ESS News",
         "pickups": 1,
-        "date": "2026-08-18",
+        "date": "2026-08-13",
         "outlets": [
           "ESS News"
         ]
@@ -1512,9 +1520,9 @@
         ]
       },
       {
-        "representative_title": "Scatec completes 'Africa's largest' solar-plus-storage Obelisk project, adding 200 MWh of BESS - Energy Storage - ESS News",
+        "representative_title": "Risen Energy signs Ukraine solar-plus-storage MoUs covering 200 MWh - ESS News",
         "pickups": 1,
-        "date": "2026-08-13",
+        "date": "2026-08-18",
         "outlets": [
           "ESS News"
         ]
@@ -1632,14 +1640,6 @@
         ]
       },
       {
-        "representative_title": "Accord Transformer bags \u20b98.39 Cr order for 22 transformers - scanx.trade",
-        "pickups": 1,
-        "date": "2026-09-29",
-        "outlets": [
-          "scanx.trade"
-        ]
-      },
-      {
         "representative_title": "LeSol Group partners with China-based Hefei Pengpai Energy on EV battery management systems - ET Manufacturing",
         "pickups": 1,
         "date": "2026-09-09",
@@ -1653,6 +1653,14 @@
         "date": "2026-09-07",
         "outlets": [
           "SolarQuarter"
+        ]
+      },
+      {
+        "representative_title": "Accord Transformer bags \u20b98.39 Cr order for 22 transformers - scanx.trade",
+        "pickups": 1,
+        "date": "2026-09-29",
+        "outlets": [
+          "scanx.trade"
         ]
       },
       {
@@ -1894,8 +1902,14 @@
     "articles": []
   },
   "features": {
-    "count": 311,
+    "count": 313,
     "articles": [
+      {
+        "title": "Solarworld Energy Solutions Ltd receives order worth Rs. 650 crore | EquityBulls - Howl.Link",
+        "source": "Howl.Link",
+        "date": "2026-12-08",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5mSHdfM3NEZEFONEtBUUxfX0ZHRUFpdF8xNHZMcW9Kbl95N2lNTE4tS2p6V25YNlZ5V1RV?oc=5"
+      },
       {
         "title": "The Monarch Surveyors and Engineering Consultants Ltd receives LoA worth Rs. 3.21 crore - Howl.Link",
         "source": "Howl.Link",
@@ -1907,6 +1921,12 @@
         "source": "Howl.Link",
         "date": "2026-12-08",
         "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsLXVWWDlrLTdmajV2SDVKSVVHZm1XZzN3S0R6MXhyZGNCYzFLRmIwLWNyUVROVm5rRE0w?oc=5"
+      },
+      {
+        "title": "Tejassvi Aaharam Ltd is now WEAGRO Limited | EquityBulls - Howl.Link",
+        "source": "Howl.Link",
+        "date": "2026-12-08",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBYRXNta1ZsNUZBTVVqbTQzS3VLcmZVWWwzRXBERWNKVTk4M1hySHNHVG1OdGExb05lSlJn?oc=5"
       },
       {
         "title": "Amazon invests in renewable PPAs in Malaysia and India - Developing Telecoms",
@@ -2779,16 +2799,16 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0tzc3g4dVp6RUQ0Zk52YkczNHMzbGdSWFhOZll2bFcyUk5iTHB6OE9pUk5KTlpIWVgtWTVka3Jaa3J5ckFQZWJvWk11d0JIMGd2UlktOW9TUWRCQlBPZE5kMmd4ZGR1bGlUUzI3eEYtOFUwb0pwa2RVaVptVDZMUWN2SU9sM3gwQnFDYm0wSTNyTjBLYUVLZHhYaExtN2ZfOHRkTnJuYVFwX3ZQcnpOLUluSEFsMS1xZ05SWEkycHBsdlnSAcgBQVVfeXFMTlI2ZjJCYmQ0cnYtUkdTUkYtaHIydE1IOTRGVXpZeDRWcUZSQlpHa0VJTHI5UHUtQ3lvUk9UN3RxWFZXTjVnR25XTV9ubjV2WXFwQ1lrczhkM01kdTRnWTlxTlRTaE5UTVB6WlZMVEw3ZG9hbHlBYUUzbEI3THVsaF93SGc1X2R0a0ZYeWsyb04tWWlEdUdJWDJUTzdVRVZLcGI3RUdhS1lyWWxuSHoyb090WFFONFZWWXVxVzhrMmhYNWdGT1ZfcTU?oc=5"
       },
       {
-        "title": "\u0928\u0908 turbine\u2026 \u0928\u092f\u093e order\u2026 \u0914\u0930 Suzlon \u0915\u0947 \u0932\u093f\u090f \u092c\u0921\u093c\u0940 \u0916\u092c\u0930! \nSunsure Energy \u0938\u0947 \u092e\u093f\u0932\u0947 105 MW project \u0915\u0947 \u0924\u0939\u0924 Suzlon \u0915\u0930\u094d\u0928\u093e\u091f\u0915 \u092e\u0947\u0902 21 wind turbines \u0932\u0917\u093e\u090f\u0917\u0940. \u0915\u0902\u092a\u0928\u0940 installation \u0938\u0947 \u0932\u0947\u0915\u0930 maintenance \u0924\u0915 \u0915\u0940 \u091c\u093f\u092e\u094d\u092e\u0947\u0926\u093e\u0930\u0940 \u0938\u0902\u092d\u093e\u0932\u0947\u0917\u0940. Renewable energy \u0915\u0940 \u092c\u0922\u093c\u0924\u0940 demand \u0915\u0947 \u092c\u0940\u091a \u092f\u0939 order \u0915\u093e\u092b\u0940 \u0905\u0939\u092e \u092e\u093e\u0928\u093e \u091c\u093e \u0930\u0939\u093e \u0939\u0948.\n#SuzlonEnergy #EnergyNews #ShareMarket #CleanEnergy #StockNews #IndiaBusiness #Investing - Facebook",
-        "source": "Facebook",
-        "date": "2026-06-30",
-        "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNTzliNnNLTk02SVpzaFkxeE1kQ3kzaVFZa0ozWkpZZDlPaW1qem96V3VDMmVOZXZZSXhCOHViUmFldktTTE1nNnpmRDFIR2NXdUV6OXBZSHhUckJjUUpReWVzSS1IOXNwOE9XSzIxblYxWDZ2d2VJY19Id3VFVVZpWU9nM0gyZm9TVDJMVWlwaHNpQ1RsN0FuWWtsOUR0TDRteXhIU0d5MFJoaW9FNTJjQ3lCdkFZbEp3R3FUSzMxVGs2dWVZbHlsMGZETVdlOXROcDB6c0Q3Sk9aa2pqeDNNUkdTMVlCV2RVNGxUYktRVkFSRi0wT3cwcmlGV1dmODBBWkdrRkZBajhJY0hGaTAzQnNHLWlDZ3Y5aE1WeXp3UjUzR3g5aFVWeXVLZU9nYTJWNFVDY2s0SmZRR1pKcGFzUXl4VDNIUEpHaVhiOWNNcXdzd2VmV1NCU2dOSjkxMXRBaW1lUkdyV3NGVjFLSGhmT0kyQTBZV09DMHQwT01wYWQ4MUs0dVpqTTRPb3RlUlE5eWx6SERvMENISFZqS1NaOUVxTzFSNVlGRWxDY2VjMEVTTEY5WG8tVHp0WnUyLTFFQmRMOGtMWWlSbXhiOHhIRnNrdU1vRlNBSmp5WmZ3dU5McW9oM2xkQzZhaDQ?oc=5"
-      },
-      {
         "title": "Suzlon S175 makes strong debut with 105 MW order - Manufacturing Today India",
         "source": "Manufacturing Today India",
         "date": "2026-06-30",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sUHgzWjE3UWpCVXE4amo1TDFhNkhja1J4WWMzOTkwejJLdVZLZFlqNV93VnZpUnpiUFUxMTIwdm1ZWDVlOS1Jc1BvQWdKTjMxS0NKa0NyUkJiWHB5TkZQLWw0UEtsU19ycHdmUHNCTGFtblRBdVcyajBB?oc=5"
+      },
+      {
+        "title": "\u0928\u0908 turbine\u2026 \u0928\u092f\u093e order\u2026 \u0914\u0930 Suzlon \u0915\u0947 \u0932\u093f\u090f \u092c\u0921\u093c\u0940 \u0916\u092c\u0930! \nSunsure Energy \u0938\u0947 \u092e\u093f\u0932\u0947 105 MW project \u0915\u0947 \u0924\u0939\u0924 Suzlon \u0915\u0930\u094d\u0928\u093e\u091f\u0915 \u092e\u0947\u0902 21 wind turbines \u0932\u0917\u093e\u090f\u0917\u0940. \u0915\u0902\u092a\u0928\u0940 installation \u0938\u0947 \u0932\u0947\u0915\u0930 maintenance \u0924\u0915 \u0915\u0940 \u091c\u093f\u092e\u094d\u092e\u0947\u0926\u093e\u0930\u0940 \u0938\u0902\u092d\u093e\u0932\u0947\u0917\u0940. Renewable energy \u0915\u0940 \u092c\u0922\u093c\u0924\u0940 demand \u0915\u0947 \u092c\u0940\u091a \u092f\u0939 order \u0915\u093e\u092b\u0940 \u0905\u0939\u092e \u092e\u093e\u0928\u093e \u091c\u093e \u0930\u0939\u093e \u0939\u0948.\n#SuzlonEnergy #EnergyNews #ShareMarket #CleanEnergy #StockNews #IndiaBusiness #Investing - Facebook",
+        "source": "Facebook",
+        "date": "2026-06-30",
+        "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNTzliNnNLTk02SVpzaFkxeE1kQ3kzaVFZa0ozWkpZZDlPaW1qem96V3VDMmVOZXZZSXhCOHViUmFldktTTE1nNnpmRDFIR2NXdUV6OXBZSHhUckJjUUpReWVzSS1IOXNwOE9XSzIxblYxWDZ2d2VJY19Id3VFVVZpWU9nM0gyZm9TVDJMVWlwaHNpQ1RsN0FuWWtsOUR0TDRteXhIU0d5MFJoaW9FNTJjQ3lCdkFZbEp3R3FUSzMxVGs2dWVZbHlsMGZETVdlOXROcDB6c0Q3Sk9aa2pqeDNNUkdTMVlCV2RVNGxUYktRVkFSRi0wT3cwcmlGV1dmODBBWkdrRkZBajhJY0hGaTAzQnNHLWlDZ3Y5aE1WeXp3UjUzR3g5aFVWeXVLZU9nYTJWNFVDY2s0SmZRR1pKcGFzUXl4VDNIUEpHaVhiOWNNcXdzd2VmV1NCU2dOSjkxMXRBaW1lUkdyV3NGVjFLSGhmT0kyQTBZV09DMHQwT01wYWQ4MUs0dVpqTTRPb3RlUlE5eWx6SERvMENISFZqS1NaOUVxTzFSNVlGRWxDY2VjMEVTTEY5WG8tVHp0WnUyLTFFQmRMOGtMWWlSbXhiOHhIRnNrdU1vRlNBSmp5WmZ3dU5McW9oM2xkQzZhaDQ?oc=5"
       },
       {
         "title": "Suzlon and Sunsure Energy Expand Partnership to 400.8 MW - SMEStreet",
@@ -2881,16 +2901,16 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHlJaXhUb2VWV0tkcXBfb05NVlZHTnBCZ3BzUEJJVGpZR0ZTNVNxbGwzZ2pzbklfc3NvclMzbmpidmtCd3FPOWRJUTF4RG9nc1BnYlZRaDNHM2oyVXl3bHFBcW5DbnpMRi1mc0xqbURCREptZ1JINXI5czR1VF9ENlVGZE8zdm1IMS1BZFV2SDZJTjJ1dmtZbEhBa0dLeC1BeVBTUUpEbw?oc=5"
       },
       {
-        "title": "Uttar Pradesh's First GEC-II Linked Solar Project Goes Live with Sunsure's 105 MWp Plant - Saur Energy",
-        "source": "Saur Energy",
-        "date": "2026-06-01",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcTV1OUtIM2hvNVRRYWtUZUNOTGxmRndoM2lLTFBmcGJmVnNvdE5ncFlvblZiQWQ5Q3RCR3M2bXY1Y0xMOGlVVmdYblhKMlRTVnUyWXNBZTdMS253Tjg4eWwxOWQtNmp3QTl2aWJ2azRPaEJOX2gzZE9aUm5OajZrYjlndmVfbkNWeWI2RlFWYzU4ZmRkNGNYaE8taWtaR2VIZVE0MFRtWHBhTWdIN0NlRnFHeTV5VUZJdTNNekRMT2F1YXh0S29WMENXYzl2cmMtQ2oxU01ZRQ?oc=5"
-      },
-      {
         "title": "Sunsure brings online 105-MWp solar park in India\u2019s Uttar Pradesh - Renewables Now",
         "source": "Renewables Now",
         "date": "2026-06-01",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdHlJaXhUb2VWV0tkcXBfb05NVlZHTnBCZ3BzUEJJVGpZR0ZTNVNxbGwzZ2pzbklfc3NvclMzbmpidmtCd3FPOWRJUTF4RG9nc1BnYlZRaDNHM2oyVXl3bHFBcW5DbnpMRi1mc0xqbURCREptZ1JINXI5czR1VF9ENlVGZE8zdm1IMS1BZFV2SDZJTjJ1dmtZbEhBa0dLeC1BeVBTUUpEbw?oc=5"
+      },
+      {
+        "title": "Uttar Pradesh's First GEC-II Linked Solar Project Goes Live with Sunsure's 105 MWp Plant - Saur Energy",
+        "source": "Saur Energy",
+        "date": "2026-06-01",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcTV1OUtIM2hvNVRRYWtUZUNOTGxmRndoM2lLTFBmcGJmVnNvdE5ncFlvblZiQWQ5Q3RCR3M2bXY1Y0xMOGlVVmdYblhKMlRTVnUyWXNBZTdMS253Tjg4eWwxOWQtNmp3QTl2aWJ2azRPaEJOX2gzZE9aUm5OajZrYjlndmVfbkNWeWI2RlFWYzU4ZmRkNGNYaE8taWtaR2VIZVE0MFRtWHBhTWdIN0NlRnFHeTV5VUZJdTNNekRMT2F1YXh0S29WMENXYzl2cmMtQ2oxU01ZRQ?oc=5"
       },
       {
         "title": "Ashok Ramachandran joins Suzlon as President, India Business - suzlon.com",
@@ -3265,16 +3285,16 @@
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT245WlNubV94MnB2bnZ4WWxOX1JWdVBFWFZvckMxT1Q5d1NQSFJpSjVUYkRsenRXVlNNYjBvY2JZMGFpSDQ0LVY5S1JFdHNmaWIxMTRDdmd0WjU3NkxOWF8ydEdaT0RURW93UF9DWDBSMFM3V19rcWpkd2M0VEVqWnd5MmxTeVZBT0IxNnAwTQ?oc=5"
       },
       {
-        "title": "Trina Storage, Gore Street Capital to deliver 12 GWh of new BESS projects in Europe - ESS News",
-        "source": "ESS News",
-        "date": "2026-02-24",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTQ2RnlhaG4tWDE2MDdwZklNcFNfY01VeUxGVU0zMndJMEhaNWV2am9IQlVOWjRpX1ltMHdmUEhOY1N1N2ZFYXRJRzVLYVNjTG1LMm5KZnpFQ2pRcGpyRVB2ZVhWQVl6OHcwQzdyUEFpcktlR0otTWg5aVM3VnFiU2VTOGxVTGZtVGFaMWVERjlpTlFfT3U1WUc1MmFkM2hiNmxYY3k1WFdBLTM5Q1NVZ3ZuMWRYUXQwNHpj?oc=5"
-      },
-      {
         "title": "Lightsource bp in Australia finds a buyer for large solar and storage portfolio, pivots to hybrid generation - ESS News",
         "source": "ESS News",
         "date": "2026-02-24",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUFN1NUY0NnYtaWh4dE9XNG5xOENSTHRCSDdmaXlHUVhhd3dMcWtnM1doZmszdGRWZzNYbWJHN3ZfeWVKU3lKUHdJU2ppSUd0LUZQQ0pyOUxhSXBSTUhnaExhNmNtdDByd2ZEeUJPUHl4U2x4aWVpY0RRZEF4WTJWQVVIQ3Z4MzJqeW81enYxUmlObVJtd0lOM0ZydEhzVW11dVVjaEE2YW5XeXlHRXNXOVhjbHpzVmp4TFVEUUtEQVd5Rm5RbGNmOUJ2RGJJTnZ4SGlDZnpLcEFZMkJZ?oc=5"
+      },
+      {
+        "title": "Trina Storage, Gore Street Capital to deliver 12 GWh of new BESS projects in Europe - ESS News",
+        "source": "ESS News",
+        "date": "2026-02-24",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTQ2RnlhaG4tWDE2MDdwZklNcFNfY01VeUxGVU0zMndJMEhaNWV2am9IQlVOWjRpX1ltMHdmUEhOY1N1N2ZFYXRJRzVLYVNjTG1LMm5KZnpFQ2pRcGpyRVB2ZVhWQVl6OHcwQzdyUEFpcktlR0otTWg5aVM3VnFiU2VTOGxVTGZtVGFaMWVERjlpTlFfT3U1WUc1MmFkM2hiNmxYY3k1WFdBLTM5Q1NVZ3ZuMWRYUXQwNHpj?oc=5"
       },
       {
         "title": "Suzlon Energy forms new executive council; ex-Ambuja Cements MD Ajay Kapur appointed Group CEO - The Economic Times",
