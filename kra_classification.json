@@ -1,9 +1,9 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 608,
+  "total_articles": 613,
   "press_releases": {
-    "unique_count": 230,
-    "total_pickups": 295,
+    "unique_count": 232,
+    "total_pickups": 298,
     "avg_pickups_per_release": 1.3,
     "clusters": [
       {
@@ -28,6 +28,19 @@
           "Rediff Money",
           "The Economic Times",
           "The Economic Times on MSN"
+        ]
+      },
+      {
+        "representative_title": "Sunsure Energy to Supply 434 MW of Wind and Hybrid Power to Amazon - Energetica India Magazine",
+        "pickups": 6,
+        "date": "2026-12-07",
+        "outlets": [
+          "ET Datacenters",
+          "Energetica India Magazine",
+          "Mercom India",
+          "Mercomindia.com",
+          "datacenters.economictimes.indiatimes",
+          "https://www.mvapulse.com/"
         ]
       },
       {
@@ -64,18 +77,6 @@
           "Renewable Watch Magazine",
           "pv magazine India",
           "pv-magazine-india"
-        ]
-      },
-      {
-        "representative_title": "Sunsure Energy to Supply 434 MW of Wind and Hybrid Power to Amazon - Energetica India Magazine",
-        "pickups": 5,
-        "date": "2026-12-07",
-        "outlets": [
-          "ET Datacenters",
-          "Energetica India Magazine",
-          "Mercom India",
-          "Mercomindia.com",
-          "https://www.mvapulse.com/"
         ]
       },
       {
@@ -322,7 +323,7 @@
         "pickups": 2,
         "date": "2026-11-17",
         "outlets": [
-          "Mint on MSN",
+          "Mint",
           "TradingView"
         ]
       },
@@ -448,6 +449,14 @@
         ]
       },
       {
+        "representative_title": "Max Healthcare Signs 4 MW Solar Power Purchase Agreement with Sunsure - Mercomindia.com",
+        "pickups": 1,
+        "date": "2026-01-30",
+        "outlets": [
+          "Mercomindia.com"
+        ]
+      },
+      {
         "representative_title": "Waaree Energy Storage Solutions raises funding for 20 GWh lithium-ion cell and battery pack manufacturing facility - ESS News",
         "pickups": 1,
         "date": "2026-01-05",
@@ -477,14 +486,6 @@
         "date": "2026-01-05",
         "outlets": [
           "ESS News"
-        ]
-      },
-      {
-        "representative_title": "Max Healthcare Signs 4 MW Solar Power Purchase Agreement with Sunsure - Mercomindia.com",
-        "pickups": 1,
-        "date": "2026-01-30",
-        "outlets": [
-          "Mercomindia.com"
         ]
       },
       {
@@ -552,19 +553,19 @@
         ]
       },
       {
-        "representative_title": "Australia: Fox ESS partners with Origin to expand its virtual power plant offerings - ESS News",
-        "pickups": 1,
-        "date": "2026-02-13",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
         "representative_title": "Radiance Renewables raises $100 million from European DFIs - Livemint",
         "pickups": 1,
         "date": "2026-02-09",
         "outlets": [
           "Livemint"
+        ]
+      },
+      {
+        "representative_title": "Australia: Fox ESS partners with Origin to expand its virtual power plant offerings - ESS News",
+        "pickups": 1,
+        "date": "2026-02-13",
+        "outlets": [
+          "ESS News"
         ]
       },
       {
@@ -657,6 +658,14 @@
       },
       {
         "representative_title": "Sunsure Energy, JAKSON Engineering ink solar PPA for green power supply - ET EnergyWorld",
+        "pickups": 1,
+        "date": "2026-03-21",
+        "outlets": [
+          "ET EnergyWorld"
+        ]
+      },
+      {
+        "representative_title": "Patel Engineering bags \u20b9230 crore hydroelectric power project in Bhutan - ET EnergyWorld",
         "pickups": 1,
         "date": "2026-03-21",
         "outlets": [
@@ -896,14 +905,6 @@
         ]
       },
       {
-        "representative_title": "Sunsure Energy Signs 3 Consecutive PPAs with Wonder Cement; Delivering 30 MWp Across Maharashtra & UP - PR Newswire",
-        "pickups": 1,
-        "date": "2026-04-07",
-        "outlets": [
-          "PR Newswire"
-        ]
-      },
-      {
         "representative_title": "Wonder Cement to Procure 30 MW from Sunsure\u2019s Solar Projects - Mercomindia.com",
         "pickups": 1,
         "date": "2026-04-08",
@@ -912,19 +913,27 @@
         ]
       },
       {
-        "representative_title": "Dominican Republic opens bids for renewables tender, mandates energy storage - ESS News",
-        "pickups": 1,
-        "date": "2026-04-14",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
         "representative_title": "India's Wonder Cement signs solar power deals with Sunsure Energy - S&P Global",
         "pickups": 1,
         "date": "2026-04-09",
         "outlets": [
           "S&P Global"
+        ]
+      },
+      {
+        "representative_title": "Sunsure Energy Signs 3 Consecutive PPAs with Wonder Cement; Delivering 30 MWp Across Maharashtra & UP - PR Newswire",
+        "pickups": 1,
+        "date": "2026-04-07",
+        "outlets": [
+          "PR Newswire"
+        ]
+      },
+      {
+        "representative_title": "Dominican Republic opens bids for renewables tender, mandates energy storage - ESS News",
+        "pickups": 1,
+        "date": "2026-04-14",
+        "outlets": [
+          "ESS News"
         ]
       },
       {
@@ -1152,19 +1161,19 @@
         ]
       },
       {
-        "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
-        "pickups": 1,
-        "date": "2026-06-30",
-        "outlets": [
-          "ESG News.earth"
-        ]
-      },
-      {
         "representative_title": "Suzlon Bags First 105 MW Order for New 5 MW S175 Wind Turbine from Sunsure Energy - Energetica India Magazine",
         "pickups": 1,
         "date": "2026-06-30",
         "outlets": [
           "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
+        "pickups": 1,
+        "date": "2026-06-30",
+        "outlets": [
+          "ESG News.earth"
         ]
       },
       {
@@ -1176,19 +1185,19 @@
         ]
       },
       {
-        "representative_title": "5.9 GW Order Book: Stock Below Rs 60 Secures 105 MW Order for Newly Launched 5 MW Wind Turbine - Dalal Street Investment Journal",
-        "pickups": 1,
-        "date": "2026-06-30",
-        "outlets": [
-          "Dalal Street Investment Journal"
-        ]
-      },
-      {
         "representative_title": "UltraTech Cement, India Cements to Procure 29.7 MW Captive Wind Power from Fourth Partner Energy - Energetica India Magazine",
         "pickups": 1,
         "date": "2026-06-11",
         "outlets": [
           "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "5.9 GW Order Book: Stock Below Rs 60 Secures 105 MW Order for Newly Launched 5 MW Wind Turbine - Dalal Street Investment Journal",
+        "pickups": 1,
+        "date": "2026-06-30",
+        "outlets": [
+          "Dalal Street Investment Journal"
         ]
       },
       {
@@ -1512,6 +1521,14 @@
         ]
       },
       {
+        "representative_title": "Chiron, Macquarie open platform for 1 GW solar, 500 MW BESS in Italy - Energy Storage - ESS News",
+        "pickups": 1,
+        "date": "2026-08-03",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "EDF power solutions secures PPAs with NV Energy for 400 MW solar-plus-storage project - ESS News",
         "pickups": 1,
         "date": "2026-08-20",
@@ -1523,14 +1540,6 @@
         "representative_title": "Risen Energy signs Ukraine solar-plus-storage MoUs covering 200 MWh - ESS News",
         "pickups": 1,
         "date": "2026-08-18",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
-        "representative_title": "Chiron, Macquarie open platform for 1 GW solar, 500 MW BESS in Italy - Energy Storage - ESS News",
-        "pickups": 1,
-        "date": "2026-08-03",
         "outlets": [
           "ESS News"
         ]
@@ -1608,6 +1617,14 @@
         ]
       },
       {
+        "representative_title": "Roofsol Energy Secures 4.48 MWp Repeat Solar Project Order From Metro Decorative - SolarQuarter",
+        "pickups": 1,
+        "date": "2026-09-07",
+        "outlets": [
+          "SolarQuarter"
+        ]
+      },
+      {
         "representative_title": "Rajasthan: Sunsure, Kajaria Ceramics Sign Second PPA for 20 MW RTC Project - Saur Energy",
         "pickups": 1,
         "date": "2026-09-07",
@@ -1640,27 +1657,19 @@
         ]
       },
       {
-        "representative_title": "LeSol Group partners with China-based Hefei Pengpai Energy on EV battery management systems - ET Manufacturing",
-        "pickups": 1,
-        "date": "2026-09-09",
-        "outlets": [
-          "ET Manufacturing"
-        ]
-      },
-      {
-        "representative_title": "Roofsol Energy Secures 4.48 MWp Repeat Solar Project Order From Metro Decorative - SolarQuarter",
-        "pickups": 1,
-        "date": "2026-09-07",
-        "outlets": [
-          "SolarQuarter"
-        ]
-      },
-      {
         "representative_title": "Accord Transformer bags \u20b98.39 Cr order for 22 transformers - scanx.trade",
         "pickups": 1,
         "date": "2026-09-29",
         "outlets": [
           "scanx.trade"
+        ]
+      },
+      {
+        "representative_title": "LeSol Group partners with China-based Hefei Pengpai Energy on EV battery management systems - ET Manufacturing",
+        "pickups": 1,
+        "date": "2026-09-09",
+        "outlets": [
+          "ET Manufacturing"
         ]
       },
       {
@@ -1880,6 +1889,14 @@
         ]
       },
       {
+        "representative_title": "NMDC Announces Revised Iron Ore Prices Effective 8 December 2026 | EquityBulls - Howl.Link",
+        "pickups": 1,
+        "date": "2026-12-08",
+        "outlets": [
+          "Howl.Link"
+        ]
+      },
+      {
         "representative_title": "SPR Auto Technologies Completes Equity Investment in Sunsure Solarpark - TipRanks",
         "pickups": 1,
         "date": "2026-12-01",
@@ -1902,8 +1919,20 @@
     "articles": []
   },
   "features": {
-    "count": 313,
+    "count": 315,
     "articles": [
+      {
+        "title": "Texas grid operator blocks 18 data center projects over power hurdles - ET Datacenters",
+        "source": "ET Datacenters",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxON0NqUktnTmg2bnBSZXE1aTZUODhFLTVpOFE3bk0yU3hUck5VZEpLZkZPUm11d1dVY3JaQXBCeXlLcDZMVWY4bkxTbmpKenJNYnpJMGU4LU9NelBUd0Jnd3FWbzNnb0twZ3VLaWV0eENrYXUta1JLeGlVQWV6QTJJMkVEOEdmZm4xaUdYaUlfT3VOYmZaSmVtT3R2a0EwNkx2c3Z6VTZLNzdFRG5lVkc2TUhjZWw0QnZ3dzdqeXo0NUV6WXROclJhY3ZLTWFFNE41T1JUakxlc0lYOGpsS2tSTVhtU2lXTks0UDZVQ0gtLUtYXzNXR253MWZOQdIB-wFBVV95cUxON0NqUktnTmg2bnBSZXE1aTZUODhFLTVpOFE3bk0yU3hUck5VZEpLZkZPUm11d1dVY3JaQXBCeXlLcDZMVWY4bkxTbmpKenJNYnpJMGU4LU9NelBUd0Jnd3FWbzNnb0twZ3VLaWV0eENrYXUta1JLeGlVQWV6QTJJMkVEOEdmZm4xaUdYaUlfT3VOYmZaSmVtT3R2a0EwNkx2c3Z6VTZLNzdFRG5lVkc2TUhjZWw0QnZ3dzdqeXo0NUV6WXROclJhY3ZLTWFFNE41T1JUakxlc0lYOGpsS2tSTVhtU2lXTks0UDZVQ0gtLUtYXzNXR253MWZOQQ?oc=5"
+      },
+      {
+        "title": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade",
+        "source": "scanx.trade",
+        "date": "2026-12-10",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5"
+      },
       {
         "title": "Solarworld Energy Solutions Ltd receives order worth Rs. 650 crore | EquityBulls - Howl.Link",
         "source": "Howl.Link",
@@ -1951,12 +1980,6 @@
         "source": "ET Datacenters",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWWc3TWQ3WkRjNHJXQmhTMkZuTXVUbEFrbDZRSXpWb29oMll5UWIzbVhqZTNPNFpQYUI3ejA0bTlvd3dHTmR3RkI3U1FXb0hEc3ZNdUpjMjUyZ3dMQjFyZlpES2d2T2gyNDhObld5QUl1OHlDcm1udUY2MkMzZzdLV1BZQUJqY1B3T3FVSnRIYU5LcjNZbEdZdi1QY2M0VnJGVFNGRHk2LXdvaVV6ejJkby1hWm5oQVdWM3VfeHQ4bTRLbzFfTW5LWjhiMk16VVhmUzNqUXo1c2EtMGhXd2xZM2tTeXZoVG1vNElIelFVcGNzY2w0TWJZMtIB_gFBVV95cUxPZnhEWUlhWjd0U1Z5SmR3QXd5Y2NuS3J4aUtDUkVmbHRFVlRFV2hTZmJyeUVlanRDWHNlZTdvZ0RCQnV3U1RIVGlaSXZob1pSclpyMnFYVlNvNkhmTjJLeVk2b1o0aUlUTzdnZW1BZUlObkwtTlBqcG93V3JESXQyREVMalFUaEhRcVYzZXMwZ2tVSUprLWxjekt4cVJ6TkRiU0txaDE1Mk15YlROYmV6YzJQTDAxbW9NMFpVZVJPRWFIdnFZSlU1N21JaXlISFZia1lYa0ZRajE4ZlF1RmlaMnFwTG1WSlZETjRFZGZ2dzRCcmRSVWZUQ1hGMnZTdw?oc=5"
-      },
-      {
-        "title": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade",
-        "source": "scanx.trade",
-        "date": "2026-12-06",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5"
       },
       {
         "title": "SPR Auto Technologies (NSE:SHRIPISTON): Has It Completed Solar Energy Investment? - Kalkine India",
@@ -2943,6 +2966,12 @@
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWG1IOHllZUNxVWhPcXUxRVVHZjJiZHJCT3NVTmxlSU9LOG1KZGpqb29acnl3MTd0QWxVSHlRUWJwLXp3OGhDXzhaZEg1NjJJRmNpQTNEQmhHbHpQYzFuWUU1cm5zTVFERkVlVXd2RE9XRU5WcFVXeGd1WFludXp5MkxqN2JaY2tHUHhFdHRLY2dxd1FlYWd1TXpJS2xKYUJRVGcwcUJQSnFlOExRUk9Xakw4N0w?oc=5"
       },
       {
+        "title": "Suzlon 3 MW platform sales reach nearly 9 GW with a new 195 MW order from Sunsure Energy - Suzlon",
+        "source": "Suzlon",
+        "date": "2026-05-22",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDhTeVlwNUU4Q1ZDbnpZX0hGbTFhakNpZXFBUEFvYlVsdUhkVUNNWjJOTjM2QWJoWWU5TzJxUktnWmUxYjRJNWlPRUxBMUliNWhlNU50ck5RMlJIS0xDa1YxUS1rLVpIdi1WbUw4Smp2aTZlZGltNkZ4WXdjVTZuRTdvdWc2bE5oNU5XZUlFclpvbWYwQ2dfNlRJSzJKVGNZaUxJRTlITF85YkQ5MDlEbG1IMnl3cEVxNjR5SlhRTGUwcW9qM1hpckNNNlVESXlqUFhRdnp3?oc=5"
+      },
+      {
         "title": "Suzlon Energy Shares Gain on Securing 195 MW Order - Equitypandit",
         "source": "Equitypandit",
         "date": "2026-05-22",
@@ -2995,12 +3024,6 @@
         "source": "Odisha Diary",
         "date": "2026-05-22",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUlJEMnFEVzlrcUVQOTRyd0g1RkRtM3RmdGlnOEs1S192dmdDekxpU0RkbG9qRV9HWXdxcnhhMjlhTEdvVldyOURDMEpGVzY4Q1BvaWNMdVhXcHRQbTJwZWZLazNlUjNjazlCZV9qYWtLMDh3ZGU4dkRMZkpsbHpvYWMyZDNXOE1wbDVvZU5FbFpnTllBN0VuRzZJcVFBaUNXZThsNGdndVE4bVV0cGpjcGJmMA?oc=5"
-      },
-      {
-        "title": "Suzlon 3 MW platform sales reach nearly 9 GW with a new 195 MW order from Sunsure Energy - suzlon.com",
-        "source": "suzlon.com",
-        "date": "2026-05-22",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDhTeVlwNUU4Q1ZDbnpZX0hGbTFhakNpZXFBUEFvYlVsdUhkVUNNWjJOTjM2QWJoWWU5TzJxUktnWmUxYjRJNWlPRUxBMUliNWhlNU50ck5RMlJIS0xDa1YxUS1rLVpIdi1WbUw4Smp2aTZlZGltNkZ4WXdjVTZuRTdvdWc2bE5oNU5XZUlFclpvbWYwQ2dfNlRJSzJKVGNZaUxJRTlITF85YkQ5MDlEbG1IMnl3cEVxNjR5SlhRTGUwcW9qM1hpckNNNlVESXlqUFhRdnp3?oc=5"
       },
       {
         "title": "Suzlon Energy : 3 MW platform sales reach nearly 9 GW with a new 195 MW order from Sunsure Energy - marketscreener.com",
@@ -3343,6 +3366,12 @@
         "source": "The Economic Times",
         "date": "2026-02-12",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZU16OV9ZeFlKSXNHNHpBd2RPbFgyR1l2NFlYbDJBejJqQmExMGxTMzROM180X0RuenlIR0RRd3lsT2gweVdxSEJLTmsxU1lUbDBQcUlKMEVGSE9ndjRTakpWLUdGT0Z4ZFBYSWNsT212MFJsQUlIZkVGb3hkVS1XXzBjbXh3OXBrRm50al81cGhWN3hvc1FfaFpyY1pwOGpaMDZZRnIxU1k3VG9sMVdzeWxaY2I3Y0lZRjFCeVU2bm9XSXJlRjdzeEU3clk0UdIB0wFBVV95cUxPSFNLREtNMTUzZDBBSXF6bXlCLU1pVlRpdGZzd2tvUF84R0t4SEFDVlpONGxISmZQVWtXMlhFSll3YjNzZWNveG53eUlXek50bzNPbmdSNThpM2g1X3VOWlA2aGludEw0NTZqWXEzN1Q3dEptTHA1RmFsb1o2OWR5dXotQjFrdG5YeWtONVVVYldtd0xQZ3kta1hpdVYtdjZGTnFPZlpCbkZzcERZNUo3aFo2V01RZUpFd0MxTndiSG5nN1ZCeVdlSkgxdWRsaW52bUFN?oc=5"
+      },
+      {
+        "title": "XLRI Placement 2026: Over 576 domestic offers, 2 international; 42.5% students receive PPO - The Indian Express",
+        "source": "The Indian Express",
+        "date": "2026-02-11",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnd6bEE3SmJzeERoOHRTQ1FuNkt5RkVaUzNwOG5wRlFTZXRoemZWYmVReW1INXhCaXltLTBHNWZMdGt1dElyQnpEZFVyTWI2VzYwS2Y2R1BRQjB4M29lS2hMbUp6YjBTUHJvbVJ5dlhIN2VZNm9hRjV0MVN4N0dRR2xBMHpzcEZ3UjN0V04xOGVlakJWYmdiLXh4WDRBNHQzUElHbWd1RXlKcU1WcmxOZ3dSWjJGczlpMFhEeEQtdjFHb1FYM05INNIBzwFBVV95cUxQVnI2dG0tLUNSb0l2QzRVaEo3bTdBbDJ2OFoyYXhuNEZNaElXTzNZU0hFSEYyZ3lfblJfZG1FOWhQQldsbTNOSjgyZFlFQjJhN1VreFpZcWo5VE5ZZFRYRGE0OUJaaDFTdmxuNFpGWWxzZHV4NW5CeWluYjREN0dQakk5WGRDVHVtTV9tZjBSOERaTl9QZHVELWMzOWFqdzh1Wk5PUVQ0UmxyTmNRRmRmb0FrM0ZLU0VIekgydjMyc1NmLWk3ZFZudnlod1h5aGs?oc=5"
       },
       {
         "title": "XLRI Achieves 100% Placement for 2024-26 Batch; Highest Package Hits Rs 1.1 Crore - The Avenue Mail",
