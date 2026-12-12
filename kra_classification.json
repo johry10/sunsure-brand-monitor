@@ -1,18 +1,19 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 613,
+  "total_articles": 623,
   "press_releases": {
-    "unique_count": 232,
-    "total_pickups": 298,
+    "unique_count": 234,
+    "total_pickups": 303,
     "avg_pickups_per_release": 1.3,
     "clusters": [
       {
         "representative_title": "Sunsure Energy commissions 105 MWp solar plant in Mahoba; kicks off Uttar Pradesh's first green power evacuation under Green Energy Corridor-II - Business Standard",
-        "pickups": 8,
+        "pickups": 9,
         "date": "2026-06-01",
         "outlets": [
           "Business Standard",
           "Energetica India Magazine",
+          "PR Newswire",
           "SolarQuarter",
           "TheWire.in",
           "energynews.pro"
@@ -153,6 +154,15 @@
           "Construction World",
           "SolarQuarter",
           "Solarbytes"
+        ]
+      },
+      {
+        "representative_title": "Accord Transformer & Switchgear Secures Orders Worth \u20b91.76 Crore from Uno Minda and Sunsure Energy | EquityBulls - Howl.Link",
+        "pickups": 3,
+        "date": "2026-12-08",
+        "outlets": [
+          "EquityBulls",
+          "Howl.Link"
         ]
       },
       {
@@ -545,19 +555,19 @@
         ]
       },
       {
-        "representative_title": "Indonesia to announce new government regulation to encourage BESS, hydrogen in remote locations - ESS News",
-        "pickups": 1,
-        "date": "2026-02-11",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
         "representative_title": "Radiance Renewables raises $100 million from European DFIs - Livemint",
         "pickups": 1,
         "date": "2026-02-09",
         "outlets": [
           "Livemint"
+        ]
+      },
+      {
+        "representative_title": "Indonesia to announce new government regulation to encourage BESS, hydrogen in remote locations - ESS News",
+        "pickups": 1,
+        "date": "2026-02-11",
+        "outlets": [
+          "ESS News"
         ]
       },
       {
@@ -905,14 +915,6 @@
         ]
       },
       {
-        "representative_title": "Wonder Cement to Procure 30 MW from Sunsure\u2019s Solar Projects - Mercomindia.com",
-        "pickups": 1,
-        "date": "2026-04-08",
-        "outlets": [
-          "Mercomindia.com"
-        ]
-      },
-      {
         "representative_title": "India's Wonder Cement signs solar power deals with Sunsure Energy - S&P Global",
         "pickups": 1,
         "date": "2026-04-09",
@@ -926,6 +928,22 @@
         "date": "2026-04-07",
         "outlets": [
           "PR Newswire"
+        ]
+      },
+      {
+        "representative_title": "Wonder Cement to Procure 30 MW from Sunsure\u2019s Solar Projects - Mercomindia.com",
+        "pickups": 1,
+        "date": "2026-04-08",
+        "outlets": [
+          "Mercomindia.com"
+        ]
+      },
+      {
+        "representative_title": "Mova launches new plug-in solar and storage: LumeGret A2000, A4000 - ESS News",
+        "pickups": 1,
+        "date": "2026-04-14",
+        "outlets": [
+          "ESS News"
         ]
       },
       {
@@ -1169,14 +1187,6 @@
         ]
       },
       {
-        "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
-        "pickups": 1,
-        "date": "2026-06-30",
-        "outlets": [
-          "ESG News.earth"
-        ]
-      },
-      {
         "representative_title": "Suzlon Energy Rises 2% on Fresh 105 MW Order Win - Equitypandit",
         "pickups": 1,
         "date": "2026-06-30",
@@ -1185,19 +1195,27 @@
         ]
       },
       {
-        "representative_title": "UltraTech Cement, India Cements to Procure 29.7 MW Captive Wind Power from Fourth Partner Energy - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-06-11",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
         "representative_title": "5.9 GW Order Book: Stock Below Rs 60 Secures 105 MW Order for Newly Launched 5 MW Wind Turbine - Dalal Street Investment Journal",
         "pickups": 1,
         "date": "2026-06-30",
         "outlets": [
           "Dalal Street Investment Journal"
+        ]
+      },
+      {
+        "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
+        "pickups": 1,
+        "date": "2026-06-30",
+        "outlets": [
+          "ESG News.earth"
+        ]
+      },
+      {
+        "representative_title": "UltraTech Cement, India Cements to Procure 29.7 MW Captive Wind Power from Fourth Partner Energy - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-06-11",
+        "outlets": [
+          "Energetica India Magazine"
         ]
       },
       {
@@ -1489,17 +1507,17 @@
         ]
       },
       {
-        "representative_title": "SPR Auto Technologies to acquire minor stake in Sunsure Solarpark - Business Standard",
-        "pickups": 1,
-        "date": "2026-08-26",
-        "outlets": [
-          "Business Standard"
-        ]
-      },
-      {
         "representative_title": "Hinduja Group announces Rs 25 billion clean energy investment in Tamil Nadu - Renewable Watch",
         "pickups": 1,
         "date": "2026-08-17",
+        "outlets": [
+          "Renewable Watch"
+        ]
+      },
+      {
+        "representative_title": "Suzlon secures 250 MW wind order from Torrent Group - Renewable Watch",
+        "pickups": 1,
+        "date": "2026-08-25",
         "outlets": [
           "Renewable Watch"
         ]
@@ -1510,14 +1528,6 @@
         "date": "2026-08-13",
         "outlets": [
           "ESS News"
-        ]
-      },
-      {
-        "representative_title": "Suzlon secures 250 MW wind order from Torrent Group - Renewable Watch",
-        "pickups": 1,
-        "date": "2026-08-25",
-        "outlets": [
-          "Renewable Watch"
         ]
       },
       {
@@ -1534,6 +1544,14 @@
         "date": "2026-08-20",
         "outlets": [
           "ESS News"
+        ]
+      },
+      {
+        "representative_title": "SPR Auto Technologies to acquire minor stake in Sunsure Solarpark - Business Standard",
+        "pickups": 1,
+        "date": "2026-08-26",
+        "outlets": [
+          "Business Standard"
         ]
       },
       {
@@ -1617,27 +1635,11 @@
         ]
       },
       {
-        "representative_title": "Roofsol Energy Secures 4.48 MWp Repeat Solar Project Order From Metro Decorative - SolarQuarter",
-        "pickups": 1,
-        "date": "2026-09-07",
-        "outlets": [
-          "SolarQuarter"
-        ]
-      },
-      {
         "representative_title": "Rajasthan: Sunsure, Kajaria Ceramics Sign Second PPA for 20 MW RTC Project - Saur Energy",
         "pickups": 1,
         "date": "2026-09-07",
         "outlets": [
           "Saur Energy"
-        ]
-      },
-      {
-        "representative_title": "Sunsure Energy Signs Hybrid PPA With Kajaria Ceramics - Construction World",
-        "pickups": 1,
-        "date": "2026-09-09",
-        "outlets": [
-          "Construction World"
         ]
       },
       {
@@ -1670,6 +1672,22 @@
         "date": "2026-09-09",
         "outlets": [
           "ET Manufacturing"
+        ]
+      },
+      {
+        "representative_title": "Roofsol Energy Secures 4.48 MWp Repeat Solar Project Order From Metro Decorative - SolarQuarter",
+        "pickups": 1,
+        "date": "2026-09-07",
+        "outlets": [
+          "SolarQuarter"
+        ]
+      },
+      {
+        "representative_title": "Sunsure Energy Signs Hybrid PPA With Kajaria Ceramics - Construction World",
+        "pickups": 1,
+        "date": "2026-09-09",
+        "outlets": [
+          "Construction World"
         ]
       },
       {
@@ -1801,19 +1819,19 @@
         ]
       },
       {
-        "representative_title": "Top 15 Commercial Rooftop Solar Companies in India for 2027: Tata Power Solar, Roofsol, Mahindra Solarize, CleanMax and Fourth Partner Energy - GreentechLead",
-        "pickups": 1,
-        "date": "2026-11-14",
-        "outlets": [
-          "GreentechLead"
-        ]
-      },
-      {
         "representative_title": "Amazon announces new wind and solar contracts for India - energynews.pro",
         "pickups": 1,
         "date": "2026-11-18",
         "outlets": [
           "energynews.pro"
+        ]
+      },
+      {
+        "representative_title": "Top 15 Commercial Rooftop Solar Companies in India for 2027: Tata Power Solar, Roofsol, Mahindra Solarize, CleanMax and Fourth Partner Energy - GreentechLead",
+        "pickups": 1,
+        "date": "2026-11-14",
+        "outlets": [
+          "GreentechLead"
         ]
       },
       {
@@ -1881,7 +1899,7 @@
         ]
       },
       {
-        "representative_title": "Accord Transformer & Switchgear Secures Orders Worth \u20b91.76 Crore from Uno Minda and Sunsure Energy | EquityBulls - Howl.Link",
+        "representative_title": "NMDC Announces Revised Iron Ore Prices Effective 8 December 2026 | EquityBulls - Howl.Link",
         "pickups": 1,
         "date": "2026-12-08",
         "outlets": [
@@ -1889,11 +1907,11 @@
         ]
       },
       {
-        "representative_title": "NMDC Announces Revised Iron Ore Prices Effective 8 December 2026 | EquityBulls - Howl.Link",
+        "representative_title": "Accord Transformer & Switchgear Limited Announces Receipt of Material Purchase Orders from Uno Minda Limited and Sunsure Energy Private Limited",
         "pickups": 1,
         "date": "2026-12-08",
         "outlets": [
-          "Howl.Link"
+          "MarketScreener"
         ]
       },
       {
@@ -1919,8 +1937,14 @@
     "articles": []
   },
   "features": {
-    "count": 315,
+    "count": 320,
     "articles": [
+      {
+        "title": "AEMC consults on mandatory firming obligation for Australian data centres - ET Datacenters",
+        "source": "ET Datacenters",
+        "date": "2026-12-11",
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPYm5lc1NnZHVmUzdvalBMNHFrSkF1bnc3dzMwcmo1X2ZCWFExcVB3VjFmM2RPZzVmbjJ1Y1NmSWtNa3dQSkJQRHVGZ2t1ZmR5UEpKcDZ6U0NXVDhlYjRObWhqc3lPU0RwMG1wakJ2N0V3aVEyQ2tjZmc5UTlYS2NPSjBOSzlFY091N1U5Y3hDaWtyUnR1S3A5QWRNVTk4T3F4Tmt3cEloRzFmaGpwazdIaDU1a2VvTWtmaUxJN04xLTB5X1JxeERIYlBXUkxEZDRXbEtlSXY1bXpxeHJfbHJ4Qzg2TGVVYWgzQnAxSi1wMm5wcDRQMk5PWV9oeVRxT0Z2RC12SzVWYVFPX29oUFVUU3FHeEN1dW1DMEJXUDh6aVBHeU5zazRlZjZJRXN6Qm5vRjgyVUt4Z9IBgAJBVV95cUxPQThXSjdIampQdUNLQnF1X1ptSm0yNkJmcWZORTQtLTA0TGZLRFpjMlk2U0Z6UEVyNU14WEszaThvc1RaRVBBMEgxUHBLXzUzbnVfRWYwWElQMUNPNjNONDRxejhmaGxub2lNN19kM2paY1RUT3czalNDd1Utamh5cEk5Z3BmRTB2cVhubEdieUdFTnBTMm1HOFFtcUVtVDcyTE1QSXB5bGphUXMzdVl4Ulloc3FLbkVIaFlLMUs4OG8tOTlIdUtEWEJNcjYzWjFyMjB6ejVDWWZKNm1ZUXlLeXZObWNrRW8ycnNWNmJsX29IajJfdjItOVJmNnh1cGND?oc=5"
+      },
       {
         "title": "Texas grid operator blocks 18 data center projects over power hurdles - ET Datacenters",
         "source": "ET Datacenters",
@@ -2018,16 +2042,16 @@
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2ZtYlJEQm9qTFI4a3V3VDBWQ3dvQ1ZreWVRMHNKN1E3aEdyZFEzc0MzcEgwN1F1cUJzaVBKTWVlTXNVYjJGY1l3S3J0a19OTFdQTWFTTkREclcyTlZaeFJMR1h6T0h0elREVjJHaTRsVGN0UHU1SkZaNmVHTlZFdkFyVGo2SFZRR0lkekhZRlNydDNLN3hGa0xEU2JmWGl1?oc=5"
       },
       {
-        "title": "Amazon to Invest $7 Bn in India Renewables by 2030, Adds 934 MW Wind-Solar Projects - Saur Energy",
-        "source": "Saur Energy",
-        "date": "2026-11-18",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT0M1Ql9wcFZ1TlczQ0VMNTUtY2IxYzBaSlotN1BwWHlPZEk5NWRjQ1dScm91aHVtN0dJTS1IeGZpemJFdTRQbGRMOFlSM2lPb2FNUWxCcmFpcER4OHFnUUlwOW9Vb01IWkJVc05nVnV2SlMzMk1HVThJenpHb1VVdnNPcERoZWFlSzdTX3ZOVjBlanZ5U0hsNlZaTjRsTnZJM0JGTDZOaFdZT19OWTBldER6S3dfNFFGWjg4bUpIXzcxTzZrNzBaU0NMZ09mandD?oc=5"
-      },
-      {
         "title": "Amazon commits fresh $7 billion in India for green energy - The Times of India",
         "source": "The Times of India",
         "date": "2026-11-18",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzZ3c05vSml0RDFpb0pNZDhDWHhoUGlaTDNrLUFzaGplaXpERThQMTV1RnpRYjY5emRoeVV2N3ZIZFRIdnJfV1dORlU2X21kZDA2MkpHTkRWNVptWWNXeUJGN2tJUmRfclExOGk5Z3JQTHVPY2dmLWdYS2stdHYxYUZ0ZXhnNHFxVFZGYTFVLUdReGVOc1F3aHFKYXMzaEJfUWJVZzBZb1ZVYkhDLVNiM2hFNGdnbE9KUldMN3M3alZUbk1yVFd2MnBPSjZpeVd6ZmhCTGdBQmp5UdIB3wFBVV95cUxQMk14VWNUN3NSVjNwdFduR0lyX1FmQUotWEVjM1hxblVmZnN3Mm1xSlNBcTFTT0RxU1VhVUZMMHVnZWZDdlgwU29FNGZmT0wtWlVNa0Rka3ZyeE5VMHNQTDBBWkRrOHBTZldfdFhsNEh1eHJlNEh5cDE2OFRtRjRLVGlmY3JWSVJDV3dPUk1qYnpSekk4djVEcFEyaTNsNi1WUU5fdGFVTXNlOFRFMDM5RVJqVnpvYTgxQ3pwdUFRN3QwTkJQWjVUd2ozY1JhVmdwMHMxdERTWXc1ejZGSWww?oc=5"
+      },
+      {
+        "title": "Amazon to Invest $7 Bn in India Renewables by 2030, Adds 934 MW Wind-Solar Projects - Saur Energy",
+        "source": "Saur Energy",
+        "date": "2026-11-18",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT0M1Ql9wcFZ1TlczQ0VMNTUtY2IxYzBaSlotN1BwWHlPZEk5NWRjQ1dScm91aHVtN0dJTS1IeGZpemJFdTRQbGRMOFlSM2lPb2FNUWxCcmFpcER4OHFnUUlwOW9Vb01IWkJVc05nVnV2SlMzMk1HVThJenpHb1VVdnNPcERoZWFlSzdTX3ZOVjBlanZ5U0hsNlZaTjRsTnZJM0JGTDZOaFdZT19OWTBldER6S3dfNFFGWjg4bUpIXzcxTzZrNzBaU0NMZ09mandD?oc=5"
       },
       {
         "title": "Amazon plans US$7 billion investment in Indian solar, wind projects by 2030 - PV Tech",
@@ -2100,6 +2124,12 @@
         "source": "Construction Review",
         "date": "2026-11-17",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTm14MTBnSEtaVGFoT19QMGVDVzJwcmpIa29XcHdMSXZwUTRRbVUtVVhJdmVJUWpFd0Y2enNiWjEyd0tGYi04T3R6SFdoZmpZUko4MnJ0NW1qS1JVSG1tRWhxSmE4SVdtOEV3MzI4d3hfTzkzSDJLWlEzNExuN0xqQUJpZlQyVjJEZHowbGo4RHR6SXZjVmRzZ3dUYno?oc=5"
+      },
+      {
+        "title": "Amazon to pump $7 billion in renewable energy projects in India by 2030 - ET EnergyWorld",
+        "source": "ET EnergyWorld",
+        "date": "2026-11-17",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVEpIcXdTTkFYYURxMi1QNE9wUUVXQTZHWFRqSEVnRGdGR3VubU1oOXNYYjQ1YWZ4b28zOXJDRDQzc3Z0ZkVmRHNRMl9KeEhUV3gtN2NIcFBCV2FIZjlMZ2tBMjU5YmtZY29DSm9CQmxLWWdOV1FpcnYzSnRnX01DUXN2cEVqX29EZ29CNHhZUVdZNk1Ndlkwcjd4N0JLNnU3SWhmdkR4R1pTbG43ZVYwTnk2VlFXQTgwbkF6MlIwZVk0Wll5SS1ldU1KYjVnakhfN1hudlN30gHbAUFVX3lxTE1PbVZSMkxzb1lOdmZ1QzUtWC11VU5rd3dWbkh6WHRZMGRhWTJNb3ZUSkRwZDNNNWNYZ1ZZNC15Y0h5MUhnRlpJeXFwRDE4WmRadWYtVER2dXpvRkxoNy1tRW02YnB3dUVEUWxwbnBYdUhtUFVuTnk3Zy1hb082eW5xem5xaVZ3RE5MNk5hdW8tcVNHTmxLMzROeTRzdkRPQ1M0eHlPZUwtVGVLeGxZelh3REY3NWx1VXdWaHFkVHY1OEwxNEJfWTdYWklxaHBXd1A4NnBPMjRrRF9QRQ?oc=5"
       },
       {
         "title": "Amazon\u2019s India Clean Energy Projects Could Power 3.5 Million Homes a Year: Where Are They? - NiftyTrader",
@@ -2576,6 +2606,12 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2ZzaHdWWkRUUjlRRE5lcWV4SmxqQnpyUHU4OWI3TG9id2hNdGVVTHk1NmVsMUJkWHM1d1BTZkI1MkFMbDFsYTBvNFUzUGJpRkNxeHpPV0hDY19Wb0ZPZml3MEtjbW41YlhtTFBuWk04b2dHcG15MEktUEFVal9DYTd2VFl0dlEyRjFSUlotQ24waWxDc1Y0c3VpQl9Ca19aX0hUOEpWOA?oc=5"
       },
       {
+        "title": "PVFarm rolls out RE STACK software for utility-scale BESS planning - ESS News",
+        "source": "ESS News",
+        "date": "2026-08-14",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc0xLNmNnRWNRd2RNV0lGWXZvZTNvZTAtZ3JZcVhTRkh0N0xyQVBOLXVGQUw5U3A3anN3X19xbFJwN3AtRjFRT3FKdngxNFpwN19RZEFwNlA0M2RoVnFLMDhtRlp4czFJRkxKRWl6N3JzYmFCLU5kWEQyOXVKUFNxalBxejBnb3NOMEd6YUFZcjR3RlgxdDBtZ19WZlZqeVB1ZU9KWEpR?oc=5"
+      },
+      {
         "title": "\u2018Inverterless\u2019 BESS installed in Australia: Relectrify delivers AC power directly from cells - ESS News",
         "source": "ESS News",
         "date": "2026-08-14",
@@ -2652,6 +2688,12 @@
         "source": "NDTV Profit",
         "date": "2026-07-28",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdFNkTlM0OUpFcEJMMFIzTzctdjQyWVVzTWlUT2VJSmpiQTFvZll0dFNVVzREaG51NHVOQlJHNGgwWXVoZW55YmszV1ZTelpiNVVLenc0c3ZKUjVMc0JZSl8ydndtY2tVazZhOFlqV3ZiWjRrMlpYa0gwSkgxNDBQMVlMMkNNQzcxUW5PY2VETU03anhPbHg4OFJRb2pnZE9FbkJEYnowYVM1MnZlOW5GM3E1S2g3ekNQSTRoaXU5OUF4Y3UwVzlGRnZR0gHSAUFVX3lxTE5Ddm1NNFg4cVNTNTVtZ1Voc3pBMTE4bVV6ZExEV21kM3pkR1EyLThWckxKWDhDRExGejVXZ2xHaEZoU29aUWhtLUJYNW1xY1oyOE8zUVpMcS1FcTVYMEdPQ0xacHBtNU5QQkdVWGlBTWZSNHlldzFpMEZvUm0xNE1oejVydFJpNjAyRksxTG9SUlY4bGwya183eE5ZRkdnU0FXeFgtSHNxd2pIbkwtczhOWlVJbWFOUGRDRFRKU29ySUtKZE9FWDFtcVVfdDFNN1NYUQ?oc=5"
+      },
+      {
+        "title": "Suzlon Energy board to consider Q1FY27 results on July 28; shares down 10% in July - Livemint",
+        "source": "Livemint",
+        "date": "2026-07-20",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORmU3dVA3bTNoTk1HN2ZQZWZieVdyczQ1SG10eG92eW40UlgybzJ0YmxWZV9QcTdqUjcxaktScUR3eFhZeEtES1E2V1JaVFd4QjNSd1RtSTFKQklJdjdaU0h4bFhMeWVNMV9hUDdXNldHQkVXbDI0WEFrRzJ5UnBRZkRYM2pMQmQ1MkpOMnowekZfTVRiNkdqc1UzdXFjWjFPdHNuNVFLQkVseDk0bE1iZlFzLUU4V0NrU092dWpTaGtsTHFnUFQxdnFlV3B0bl9na3VEVjdXQl9Za3lVU2lrZlN2dnTSAeoBQVVfeXFMTUJIdHFMdGRKTWw2bmN2dVZJNnp4TGlWWkpVZHNqbEhVM3ZVWkRYdzB5UmFsUk1HT2NUZWM4cjVUdGZ6XzJMZG4tRDEtT0tqZWI5Z29RZzFKSmZGV01abEw3eWhrOW5FajhnY2VuSTZ2Mm5TX2F5SHo3STlQX0lxQUszZHBBMUN1b240THZaWGNwdTZrZXZNOExfbHFPMFZEWkhoWnJYWXFWUHdVSk1NNFUtUms1MldQUHRsNVcxYTZTcEtqUHotNFRYVlNrV3hQVHIya2tzQ3AyWGt1dG5aU1p2ODJXSGN1OVhR?oc=5"
       },
       {
         "title": "DSK Legal, Khaitan & Co act on Sunsure Energy securing \u20b9262 crore project finance from FMO, Axis Bank - Bar and Bench",
@@ -3300,6 +3342,12 @@
         "source": "Renewables Now",
         "date": "2026-03-06",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYktpc2tYS25oWU1SdzFHa3JMQlEzc0t6bzFGVTZ0b3ZKQ3ZLOXhMR1dsTmVFZ241UGNLdkJsS3pJdExkVE5FUnNjQmVIbDc3UlcyODgyYWptT25QQzN5OUdyQzI3UW5XN3VXbTVJWm9lM3QzelhveFhMbV8ycXpja3dHMnEtSm12SklLLXdMUk9Yek5sdFgyMTdENTlLR0NmZDFCVlVaVQ?oc=5"
+      },
+      {
+        "title": "The midnight sun: RTC is the industrialization of renewables and the path to energy sovereignty - ET Edge Insights",
+        "source": "ET Edge Insights",
+        "date": "2026-02-26",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1o5M2dETk0tSjNvbW5QUGR4WEFTdGt0ZVJscmdKeUN1S3BLNktlQ3dUZ3AwdDRXamtOXzdJak1BZjVMSXBHZjRROGdzSFlCT3ZMcGE5aDBWSUEyOE9xeTByd1djUDdhSHFZQksxc0tqeTJaVFI0eXdZbWpLMThJYWRXekJ2OWx1ZEI1SXkxWkJkMFVPeTJQVTZmbWoyTjZxTmF2dWQ4OXdmMVBCQW5sM1dKSjUweWtmSHZJQ2dxR25XLUJtVFhUQ2FMRDdXWVYydXplam5n?oc=5"
       },
       {
         "title": "AlphaESS releases containerized C&I storage system - ESS News",
