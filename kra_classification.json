@@ -1,6 +1,6 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 660,
+  "total_articles": 664,
   "press_releases": {
     "unique_count": 245,
     "total_pickups": 317,
@@ -212,20 +212,20 @@
         ]
       },
       {
-        "representative_title": "Sunsure commissions first 105MW solar plant under Green Energy Corridor-II in Uttar Pradesh - PV Tech",
-        "pickups": 2,
-        "date": "2026-06-01",
-        "outlets": [
-          "PV Tech"
-        ]
-      },
-      {
         "representative_title": "Suzlon Secures 195 MW Repeat Order from Sunsure Energy, Expands 3 MW Platform Footprint to Nearly 9 GW - Energetica India Magazine",
         "pickups": 2,
         "date": "2026-05-26",
         "outlets": [
           "Construction World India",
           "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Sunsure commissions first 105MW solar plant under Green Energy Corridor-II in Uttar Pradesh - PV Tech",
+        "pickups": 2,
+        "date": "2026-06-01",
+        "outlets": [
+          "PV Tech"
         ]
       },
       {
@@ -345,7 +345,7 @@
         "date": "2026-12-07",
         "outlets": [
           "Data Center Dynamics",
-          "DatacenterDynamics"
+          "Datacenter Dynamics"
         ]
       },
       {
@@ -581,6 +581,14 @@
         ]
       },
       {
+        "representative_title": "XLRI records over 576 domestic offers in 2026 placements, 42.5% students secure PPOs - India Today",
+        "pickups": 1,
+        "date": "2026-02-11",
+        "outlets": [
+          "India Today"
+        ]
+      },
+      {
         "representative_title": "Indonesia to announce new government regulation to encourage BESS, hydrogen in remote locations - ESS News",
         "pickups": 1,
         "date": "2026-02-11",
@@ -610,14 +618,6 @@
         "date": "2026-02-13",
         "outlets": [
           "ESS News"
-        ]
-      },
-      {
-        "representative_title": "XLRI records over 576 domestic offers in 2026 placements, 42.5% students secure PPOs - India Today",
-        "pickups": 1,
-        "date": "2026-02-11",
-        "outlets": [
-          "India Today"
         ]
       },
       {
@@ -709,19 +709,19 @@
         ]
       },
       {
-        "representative_title": "Patel Engineering bags \u20b9230 crore hydroelectric power project in Bhutan - ET EnergyWorld",
-        "pickups": 1,
-        "date": "2026-03-21",
-        "outlets": [
-          "ET EnergyWorld"
-        ]
-      },
-      {
         "representative_title": "UltraTech Cement Limited to acquire 26.18% stake in Sunsure Solarpark Seven - CNBC TV18",
         "pickups": 1,
         "date": "2026-03-18",
         "outlets": [
           "CNBC TV18"
+        ]
+      },
+      {
+        "representative_title": "Patel Engineering bags \u20b9230 crore hydroelectric power project in Bhutan - ET EnergyWorld",
+        "pickups": 1,
+        "date": "2026-03-21",
+        "outlets": [
+          "ET EnergyWorld"
         ]
       },
       {
@@ -1109,19 +1109,19 @@
         ]
       },
       {
-        "representative_title": "Sunsure and Vikram Solar supply dispute enters arbitration - Solarbytes",
-        "pickups": 1,
-        "date": "2026-05-08",
-        "outlets": [
-          "Solarbytes"
-        ]
-      },
-      {
         "representative_title": "Suzlon bags 195 MW wind energy order from Sunsure Energy - The Economic Times",
         "pickups": 1,
         "date": "2026-05-22",
         "outlets": [
           "The Economic Times"
+        ]
+      },
+      {
+        "representative_title": "Sunsure and Vikram Solar supply dispute enters arbitration - Solarbytes",
+        "pickups": 1,
+        "date": "2026-05-08",
+        "outlets": [
+          "Solarbytes"
         ]
       },
       {
@@ -1221,27 +1221,11 @@
         ]
       },
       {
-        "representative_title": "5.9 GW Order Book: Stock Below Rs 60 Secures 105 MW Order for Newly Launched 5 MW Wind Turbine - Dalal Street Investment Journal",
+        "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
         "pickups": 1,
         "date": "2026-06-30",
         "outlets": [
-          "Dalal Street Investment Journal"
-        ]
-      },
-      {
-        "representative_title": "UltraTech Cement, India Cements to Procure 29.7 MW Captive Wind Power from Fourth Partner Energy - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-06-11",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
-        "representative_title": "Suzlon Energy Rises 2% on Fresh 105 MW Order Win - Equitypandit",
-        "pickups": 1,
-        "date": "2026-06-30",
-        "outlets": [
-          "Equitypandit"
+          "ESG News.earth"
         ]
       },
       {
@@ -1253,11 +1237,27 @@
         ]
       },
       {
-        "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
+        "representative_title": "UltraTech Cement, India Cements to Procure 29.7 MW Captive Wind Power from Fourth Partner Energy - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-06-11",
+        "outlets": [
+          "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "5.9 GW Order Book: Stock Below Rs 60 Secures 105 MW Order for Newly Launched 5 MW Wind Turbine - Dalal Street Investment Journal",
         "pickups": 1,
         "date": "2026-06-30",
         "outlets": [
-          "ESG News.earth"
+          "Dalal Street Investment Journal"
+        ]
+      },
+      {
+        "representative_title": "Suzlon Energy Rises 2% on Fresh 105 MW Order Win - Equitypandit",
+        "pickups": 1,
+        "date": "2026-06-30",
+        "outlets": [
+          "Equitypandit"
         ]
       },
       {
@@ -1813,6 +1813,14 @@
         ]
       },
       {
+        "representative_title": "Tessolve Semiconductor secures $75 million investment from Vector Line Capital - Manufacturing Today India",
+        "pickups": 1,
+        "date": "2026-10-12",
+        "outlets": [
+          "Manufacturing Today India"
+        ]
+      },
+      {
         "representative_title": "Sunsure Energy signs PPA with Evonith Steel for 30 MWp of solar capacity - pv magazine India",
         "pickups": 1,
         "date": "2026-10-12",
@@ -1824,14 +1832,6 @@
         "representative_title": "Greenzo Energy raises Rs 251 crore to boost green hydrogen business - Manufacturing Today India",
         "pickups": 1,
         "date": "2026-10-19",
-        "outlets": [
-          "Manufacturing Today India"
-        ]
-      },
-      {
-        "representative_title": "Tessolve Semiconductor secures $75 million investment from Vector Line Capital - Manufacturing Today India",
-        "pickups": 1,
-        "date": "2026-10-12",
         "outlets": [
           "Manufacturing Today India"
         ]
@@ -2027,8 +2027,14 @@
     "articles": []
   },
   "features": {
-    "count": 343,
+    "count": 347,
     "articles": [
+      {
+        "title": "AGI Greenpac to Invest Up to \u20b930 Crore in Two Sunsure SPVs for Renewable Power | EquityBulls - Howl.link",
+        "source": "Howl.link",
+        "date": "2026-12-23",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JLW1GaU1tcFNhanFqSDV2NlY5d016LXpwVlNUNlFvY2RwQVk0ZlBhU0xDX3N5aDF5VEtB?oc=5"
+      },
       {
         "title": "AGI Greenpac NSE:AGI Approves Rs 30 Crore Renewable Energy Deal - Kalkine India",
         "source": "Kalkine India",
@@ -2042,6 +2048,12 @@
         "url": "https://www.equitybulls.com/news/381154/agi-greenpac-invest-up-30-crore-two-sunsure"
       },
       {
+        "title": "Suzlon FY26 net profit jumps 53% to \u20b93,163 crore - scanx.trade",
+        "source": "scanx.trade",
+        "date": "2026-12-22",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRk9XN1RLQlZxa0RLNHJTSUFCdGtOVVd3QkxmLW0xaW1aSkxQRWRfSmxYcXpwUS1WZm8wbFVwYU5zZHZvcW1TdWM2VncyUG5XMFl6WDJaekNWR0swLVZxeTdBQWE5NG5nZVJxX3dGOTA5WEVHMDhRVjdSRUIxRjhWQ2xBOGd5WHNFZFJ1ZTA0bGhFejdUOXg1MXpRTHE4cUFkWGlta0JlZXZ0YjhzSjA5dDRTX2UwUG5XaldJS3BCS3J2cUYzT3dvTHdzVlluRHpObXpselRn?oc=5"
+      },
+      {
         "title": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade",
         "source": "scanx.trade",
         "date": "2026-12-22",
@@ -2052,12 +2064,6 @@
         "source": "Power Peak Digest",
         "date": "2026-12-21",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUNrM1NIck5FcGRsOU4wclBuS2VzTkdTYm43TGNUUFM3M2hMTVlPQUhZSDAxNkVTRlJRWE5SZzhjRTdCaldKNHUyWi1ublVqZlJLbDZiOVFVeXBkZGxwUVh2U1UtR3hIczVDR3pxM0Vzd2cyVGhiOVI4Z3B5bmozZlJhbV8?oc=5"
-      },
-      {
-        "title": "Suzlon FY26 net profit jumps 53% to \u20b93,163 crore - scanx.trade",
-        "source": "scanx.trade",
-        "date": "2026-12-19",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRk9XN1RLQlZxa0RLNHJTSUFCdGtOVVd3QkxmLW0xaW1aSkxQRWRfSmxYcXpwUS1WZm8wbFVwYU5zZHZvcW1TdWM2VncyUG5XMFl6WDJaekNWR0swLVZxeTdBQWE5NG5nZVJxX3dGOTA5WEVHMDhRVjdSRUIxRjhWQ2xBOGd5WHNFZFJ1ZTA0bGhFejdUOXg1MXpRTHE4cUFkWGlta0JlZXZ0YjhzSjA5dDRTX2UwUG5XaldJS3BCS3J2cUYzT3dvTHdzVlluRHpObXpselRn?oc=5"
       },
       {
         "title": "India data centre cooling water demand to surge 139 per cent by 2030 - ET Datacenters",
@@ -2082,6 +2088,12 @@
         "source": "ET Datacenters",
         "date": "2026-12-14",
         "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNd3RuMkpBUTFqb0ZwQjFXdlJmLUtJeEUwWW5FZW9oZnZnamtWNE1MOUdtTGVTLTFBeVNFYnRQLWpwTVhxdVR2a1YxU3RoWUNLdWdiVDFjTDF1a1lCQlp3REpmSWFRZkc1eVQyemZfekFqQzJab0xDenpldjdRVmNrc1YwT05Xdzg5Nl84WUw0M3ROYld4bjJxREVsRnhRQ2ozdXBTNFp4T0RoMWFldG50Q0dYM2d5SlN1MlVkamtxRE13TC1EaU5hd3BtTU5RclpqNzVWYWVWbDUxMnJsSFY2czF1QVlpYU1GNHVMUWkzVXFYRlBpY1l3QzhEYmh4cUZBY0lj0gGIAkFVX3lxTFBiYXVrZExxamplMk8yRVduQ1ZMSjlzaE92c3F6dF9KZHBMZE5IUTlaa1F1UURrOV9KZWU5TmVHbTkwWHdUQUZ3Tm5MRkhiR3MwWjY4eUM3SGZFRWticDdEV3lna0p0TGtEOWhVQzdTbkp3NzFOTk9TeEt1NTlPNEEtYWxfd3lKbHJ3MXV0V19XTzk4ZDhIWUpYUlZ0VE9NcTRNajMxZnFSWloycEpEb0YwNGo5Q01qVWpUNzI1MmU4c0tYUVdTZ21wdXo2QTVkcmxBcUtzNUNaUFIzMzhKTnpPbzFtenlNekU1SHFJOHN4Vk9GbHk0bzh1b2t3c1JQUkloZ3BzU2NqRg?oc=5"
+      },
+      {
+        "title": "AI racks drive data centers toward 800 VDC power architectures - ET Datacenters",
+        "source": "ET Datacenters",
+        "date": "2026-12-12",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTWc1WTl5Zk9XRFZOYkJkSHVWZEdRTDVvMkZyZHlBUTNkdmUybHg5ZzExYk9mcndLbEV3eUxIUlA1dUFsNExHY21zcDZVN2g5SjZLeWlwNzExQm52dHl1Rlg1SmVtcW1uNnNnRjlZSnhUNjY5SnJ0WlFwNGNWZ2VIVUFyWmR3dzNIXzhvTzlENU53X2tLYWNwbDJOb3djNFc4a0kwbHBsVzZnZU5xbHhkVW85YUVkV0RLU01GMG1uRlRrZmxna0NIbGxPS21ZOGxMMjJyVlU3ZFE3dUIxVlpZOW8zS012blpkUkFWWtIB8gFBVV95cUxPaVBCd2ZyMUZzWG9wdDAtaXR2WmdUd3Q4ak1GZEVsMS1pMlRHdGdGdmMySGNUUkNvc2pGcTNyT1pkX1JxZDRacXp5U0lsU2V4Z0RORnRiNmkxaFV0cFpidzhOTm9OVi1maTc2T3VIVWdBem5WRC15dHhtd0sxb3V5dnI0d3Q0UkNOanZVMzBoWWs5Rll4Rmt0S0dSMDhBUUtFUVJvYWRqZ3AzOVd5eHJhTndjSWVxRktuTjFyOUZmbS15OG1vdGF4dUU0NWxmVjM1ZGpDZV9wZENRQi1QMGx0RUktLU1OeHZOdE5oNVF2dlgtZw?oc=5"
       },
       {
         "title": "Nexans executive warns electrical design threatens AI capacity plans - ET Datacenters",
@@ -2138,12 +2150,6 @@
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWWc3TWQ3WkRjNHJXQmhTMkZuTXVUbEFrbDZRSXpWb29oMll5UWIzbVhqZTNPNFpQYUI3ejA0bTlvd3dHTmR3RkI3U1FXb0hEc3ZNdUpjMjUyZ3dMQjFyZlpES2d2T2gyNDhObld5QUl1OHlDcm1udUY2MkMzZzdLV1BZQUJqY1B3T3FVSnRIYU5LcjNZbEdZdi1QY2M0VnJGVFNGRHk2LXdvaVV6ejJkby1hWm5oQVdWM3VfeHQ4bTRLbzFfTW5LWjhiMk16VVhmUzNqUXo1c2EtMGhXd2xZM2tTeXZoVG1vNElIelFVcGNzY2w0TWJZMtIB_gFBVV95cUxPZnhEWUlhWjd0U1Z5SmR3QXd5Y2NuS3J4aUtDUkVmbHRFVlRFV2hTZmJyeUVlanRDWHNlZTdvZ0RCQnV3U1RIVGlaSXZob1pSclpyMnFYVlNvNkhmTjJLeVk2b1o0aUlUTzdnZW1BZUlObkwtTlBqcG93V3JESXQyREVMalFUaEhRcVYzZXMwZ2tVSUprLWxjekt4cVJ6TkRiU0txaDE1Mk15YlROYmV6YzJQTDAxbW9NMFpVZVJPRWFIdnFZSlU1N21JaXlISFZia1lYa0ZRajE4ZlF1RmlaMnFwTG1WSlZETjRFZGZ2dzRCcmRSVWZUQ1hGMnZTdw?oc=5"
       },
       {
-        "title": "Amazon invests in renewable PPAs in Malaysia and India - Developing Telecoms",
-        "source": "Developing Telecoms",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzZYTDE4Q1daXzJZMUxna0Y3OEwwRTFPWHlMQ25kSzRYY2lRSWxXUGhBSUNTUl9Ba1o5b1BMSlpTRXByRk9yY25YY2hmZ2ZQX29CUk1GcFBvaWdkQk15alF2SHhZaTZGNFd1U08yNW80X3RxdWxQYTJ5OG1fc0FoRkcxc2pSbmJQRl9MZ19XVGp4cWZOWGpKeUFlX29zTG1qMUY2TXlDUDFoQ3V6X0lVWEdZVF9yQjZBMDc2XzkxUE9UeEVrZzNoUUtEOXpUMUZMN3dN?oc=5"
-      },
-      {
         "title": "BioLite Backup Core hands-on review: 1.5 kWh of plug-in backup power - ESS News",
         "source": "ESS News",
         "date": "2026-12-07",
@@ -2154,6 +2160,18 @@
         "source": "scanx.trade",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkw3NzRMbXZNcjJkTUE0NS1JQzd3ZTZYaEJyemgtVHVKdEItVVhkTTFSNU1MUW9xX0tLWjNLTjBWMzd5OWJWWXBrVDZ0VUxmMmF1bEVoMHNFeGdBY2VrdGs3cDVSeUpVVGJLekpiMjJtMEtFNGhTeVc5dDZMQ2JwQVBkOXhsakxDTDJoWUtROU95NDB5SzVQM1d0THFvZFVEWjA5aW9rT1dtelcxSk5VamRDV0c?oc=5"
+      },
+      {
+        "title": "Amazon invests in renewable PPAs in Malaysia and India - Developing Telecoms",
+        "source": "Developing Telecoms",
+        "date": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzZYTDE4Q1daXzJZMUxna0Y3OEwwRTFPWHlMQ25kSzRYY2lRSWxXUGhBSUNTUl9Ba1o5b1BMSlpTRXByRk9yY25YY2hmZ2ZQX29CUk1GcFBvaWdkQk15alF2SHhZaTZGNFd1U08yNW80X3RxdWxQYTJ5OG1fc0FoRkcxc2pSbmJQRl9MZ19XVGp4cWZOWGpKeUFlX29zTG1qMUY2TXlDUDFoQ3V6X0lVWEdZVF9yQjZBMDc2XzkxUE9UeEVrZzNoUUtEOXpUMUZMN3dN?oc=5"
+      },
+      {
+        "title": "Bridge Data Centres adopts water reclamation and renewable energy in Johor - ET Datacenters",
+        "source": "ET Datacenters",
+        "date": "2026-12-04",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQb2hnamJfZHBQWGJKSnA2M1ozMC1EajVFbzhqTWV2WFEtb3JlNHBadkdMclBvWWJ5NlROamdUZHc0RXk1aVJMSTRyU0l2S1FCVXU3a25WbnF2ZmFSdkotNVNhN2dmb2JHRE15NndrV2huN3ptZnlmdjlKeUNVczZqVFpZeVZONW9SQW5CQjRTVVBBemNNSS1YWmRnRlY4Z1R0NGpzQjBsS3NGekYtbDhFUHRtdmZMNWNDS2RWZjdwbXVWa3h2a3puem02UUVxSGxFNmFCS3JLRDk2RktCWXMwdzNOSUp2RXBPMVZGelRfSVJFcnplNVRrTEZBYzjSAYICQVVfeXFMTVlNb1loMWVMZ0l5YzhvWGg0U1dsOEcxN056dGlzc1l0V3M1am9KVk1RdV9raTI3ZHRfblZPVlhqLU9MVVJZN2g3OHd6ZFptcjN6TUU5bktoSWVOT3ZWTDNBMVdpTjdyenNMUzB3WU5mZmNOUmZ2aVpaeFpra015Wm1pQUdmVWhpU3BFYW1OaDkyZ3Njbk80TFNwdnFzMzFMTmtLM3Vta2lOZC1fWW50SzFuVXZ4b190RXJJcDJ0Q0NQYnp4WFB1amsyY3dtZG94X183bnY2WDkzOWlNLXZzZ0twaUVNdTJWN1Y0d19SRkI0N25BVnZ2ZGRia3NieVNTbHNn?oc=5"
       },
       {
         "title": "AI data centre developers face rising pressure to fund power - ET Datacenters",
@@ -2564,16 +2582,16 @@
         "url": "https://renewablesnow.com/news/evonith-steel-to-power-maharashtra-ops-with-solar-from-sunsure-1302937/"
       },
       {
-        "title": "Buzzing stocks for Tuesday: HCL Tech, Nazara, Bank of India, TD Power, Juniper Green, Airflow Rail, Globus Power, Vikran Engg, Minda Corp, ARSS Infra Ceigall India, IRCON - TradingView",
-        "source": "TradingView",
-        "date": "2026-10-12",
-        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRjJ2QTQySmRQYklKQlhJcVowbWZXTXBOQzJ6UWhobk5kVHpwSU00QmE1NGQ3dFBSVXVTeXRjdmctYmpKVlp3Sm05Zl9LOTlMejExZWJWZk8xSk5NTzVNcS1oZVlJRnRzb1RxSE9CeUlKNW1pWXQxM3hTcDd0R1RfVGxib1lvQVJiVjFYX1I0bFhzMlJfTk94dmQ2WGZrRzREY01LMkxwV1BvYkFEUjBiSEJBcGhlclltTzdSNmExQ3A5YmpYVHlJZmdxWjZtQVpCcWFRekRBRWdRQlRmNnl6aFpxd3RLcF9qZFN0a3BzOEVyTDJkSmVTdi0yb2xZWDJLMjBEOW1nRHFiM0Y2anJjRV80RnJuNzkzeV9oMmdQOGsyOHVNYmZNdDlNcGlqZDVVQWtpTFhneVBwOTN0?oc=5"
-      },
-      {
         "title": "Andhra Pradesh targets \u20b950,000 crore for Orvakal hub - Manufacturing Today India",
         "source": "Manufacturing Today India",
         "date": "2026-10-12",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHFEelg0bTF0VUVvOHlkNGZPT0VMX2R6di1CcnBvbXlqbWdiazc5aGl4dFozTDM1Z0ZDQ0NTakJLY1lLcWRoaEhFVFo5b0pNQlRGZE0tTl9NM0xWMDA1UTBwbWxoWDY1YjBrSUp6RnU0NWdVVE5rNnJaSHduRzVZb1NHYXFNRjJ3bkdBU09lSTYyZlFZNDd5QzhvSkJKWG5t?oc=5"
+      },
+      {
+        "title": "Buzzing stocks for Tuesday: HCL Tech, Nazara, Bank of India, TD Power, Juniper Green, Airflow Rail, Globus Power, Vikran Engg, Minda Corp, ARSS Infra Ceigall India, IRCON - TradingView",
+        "source": "TradingView",
+        "date": "2026-10-12",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRjJ2QTQySmRQYklKQlhJcVowbWZXTXBOQzJ6UWhobk5kVHpwSU00QmE1NGQ3dFBSVXVTeXRjdmctYmpKVlp3Sm05Zl9LOTlMejExZWJWZk8xSk5NTzVNcS1oZVlJRnRzb1RxSE9CeUlKNW1pWXQxM3hTcDd0R1RfVGxib1lvQVJiVjFYX1I0bFhzMlJfTk94dmQ2WGZrRzREY01LMkxwV1BvYkFEUjBiSEJBcGhlclltTzdSNmExQ3A5YmpYVHlJZmdxWjZtQVpCcWFRekRBRWdRQlRmNnl6aFpxd3RLcF9qZFN0a3BzOEVyTDJkSmVTdi0yb2xZWDJLMjBEOW1nRHFiM0Y2anJjRV80RnJuNzkzeV9oMmdQOGsyOHVNYmZNdDlNcGlqZDVVQWtpTFhneVBwOTN0?oc=5"
       },
       {
         "title": "Audi India targets 16% market share as EV localisation decision nears - Manufacturing Today India",
@@ -2652,6 +2670,12 @@
         "source": "ESS News",
         "date": "2026-09-07",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV09JLUo2ZlJxVm15OUJQSFplRGJTekpGNDZNRzhVRk1vQzl0N1I0MGVwNWIyS2w1MzF3azYwaFBKeHVIaU9URDJVMkZWREhMTW04eXE2dnJyZlRiUGk5N2N0Mm9ray0yMmhZOG54SkNhcHFFNEwyOXlRMmJ3N3dRbEVKNjVGb2ZvQnRyU3NZY0xoOFlQUnkzQjB2RHh1azdkWWNESHRHVFVJVjlta25vT0F5ZGdKX3dGN3RudTJCd0JRZUE2RjRsX2FMWklVQQ?oc=5"
+      },
+      {
+        "title": "Mexico extends deadline for strategic storage projects to Oct. 30 - ESS News",
+        "source": "ESS News",
+        "date": "2026-09-07",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2FhcmlMeFdFYS1RQlpyd05vcWwyVi02amxYcTJLSVpDODg3R3FHaThaQ0dLZDhPSGZ1UU5yaXFpVzZkT0thcHpGT1hnTUVBVkJLYzROZHVKeXlqMFMwc0hpX1BjelNEQkRuaC13UHBMU2V3V0FTMlJLcE5yNlBHaFkxeHVmbGs1dmN6VVFFUWc2d1FxdFdPenN4NEFmLUZDeHFj?oc=5"
       },
       {
         "title": "Kajaria Ceramics to Invest Up to INR 12.15 Crore in Sunsure Solar Project for Captive Power - SolarQuarter",
@@ -3860,16 +3884,16 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEZJSzVpdWZWcXZUOHp2UmxQbUl1NGtzTGkyay1URGUxR3gyVExpZ21EVDB5bUMtdnFRUk1qTVF5dks5SXBLODd3Sk1aTlNGQ0dFWXM1RU9PamNXNUVRTEhRUzF3Y2t0S1A1SlpQV1lqMjFLeTZTX0RWNWREOGNhRWh3YWsySm1LbVRXeU9IQ3BoY21PUGN0cG85d0NyQi15QTFubk1WV3QxenZCMDNjdGtVcWtVV2lE?oc=5"
       },
       {
-        "title": "French energy regulator on flexible grid connections, connection queue for battery storage - ESS News",
-        "source": "ESS News",
-        "date": "2026-01-08",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTW5XbFl3bW9aeFVndm9xRjB1NzBJLUk2aXQwT25WNEsxRmNXMkpBeEJ1RzlET0EzZjdOb1dBa0RsRFJVdjNRVWZxcTFNYkFlVkdhRl9XMUNjZ3ljY3YzRXV0Tko3aTJGRHlpbTgtSjhSWVdTU0FIdXlMcGV6ajE5NWo4bXhoYjVrZW1Qbmp1TDFTNUhNTVJHV0owQWtIcUVHbWQ1UFRaMEdwY3hPU1JXaHFvLXpDZDU5WElTQU1SeEZFdUtQ?oc=5"
-      },
-      {
         "title": "HyperStrong connects 7.4 GWh of energy storage projects in Inner Mongolia - ESS News",
         "source": "ESS News",
         "date": "2026-01-08",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWER1LTFTbWNTZkZ2TllsOGtTR3N3OS1WU0Q5MGIzcHZKMklVZzlmTEQtYjd2M3NDa3RtSWtVLXdmbHg1cUpCcHBEeF95akFnU1FQa0k2QTR0dm1GZGdST0dDRmFLQm5JVlBjTExjWnlIbFRzb0tHaDJGWmhPejZJZnRaR2NZeGdlZ2dVS1ZubldKcnVFczBucWtqdTdhWUJDZ1BpaDZiUWJuTVFLWTdv?oc=5"
+      },
+      {
+        "title": "French energy regulator on flexible grid connections, connection queue for battery storage - ESS News",
+        "source": "ESS News",
+        "date": "2026-01-08",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTW5XbFl3bW9aeFVndm9xRjB1NzBJLUk2aXQwT25WNEsxRmNXMkpBeEJ1RzlET0EzZjdOb1dBa0RsRFJVdjNRVWZxcTFNYkFlVkdhRl9XMUNjZ3ljY3YzRXV0Tko3aTJGRHlpbTgtSjhSWVdTU0FIdXlMcGV6ajE5NWo4bXhoYjVrZW1Qbmp1TDFTNUhNTVJHV0owQWtIcUVHbWQ1UFRaMEdwY3hPU1JXaHFvLXpDZDU5WElTQU1SeEZFdUtQ?oc=5"
       },
       {
         "title": "India adds record 35GW+ solar PV in 2025 - PV Tech",
