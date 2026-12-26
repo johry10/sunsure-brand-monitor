@@ -1,9 +1,9 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 664,
+  "total_articles": 668,
   "press_releases": {
-    "unique_count": 245,
-    "total_pickups": 317,
+    "unique_count": 246,
+    "total_pickups": 319,
     "avg_pickups_per_release": 1.3,
     "clusters": [
       {
@@ -194,6 +194,15 @@
         ]
       },
       {
+        "representative_title": "Sunsure Advances Industrial Decarbonisation in Tamil Nadu; signs PPAs with Daeseung Autoparts & Ilgahng Automotive - Business Standard",
+        "pickups": 2,
+        "date": "2026-03-06",
+        "outlets": [
+          "ANI News",
+          "Business Standard"
+        ]
+      },
+      {
         "representative_title": "UltraTech Cement to acquire 26.18% stake in Sunsure Solarpark for \u20b919.2 crore - Alice Blue",
         "pickups": 2,
         "date": "2026-03-19",
@@ -245,20 +254,20 @@
         ]
       },
       {
-        "representative_title": "Suzlon Wins 105 MW Wind Energy Order from Sunsure Energy for Debut S175 5 MW Turbine - WindInsider",
-        "pickups": 2,
-        "date": "2026-07-01",
-        "outlets": [
-          "WindInsider"
-        ]
-      },
-      {
         "representative_title": "Multibagger renewable energy stock Suzlon Energy share price gains on 105 MW order win; do you own? - Livemint",
         "pickups": 2,
         "date": "2026-06-30",
         "outlets": [
           "Livemint",
           "Mint on MSN"
+        ]
+      },
+      {
+        "representative_title": "Suzlon Wins 105 MW Wind Energy Order from Sunsure Energy for Debut S175 5 MW Turbine - WindInsider",
+        "pickups": 2,
+        "date": "2026-07-01",
+        "outlets": [
+          "WindInsider"
         ]
       },
       {
@@ -365,6 +374,14 @@
         ]
       },
       {
+        "representative_title": "SMA launches new containerized medium-voltage substation for large-scale BESS and solar plants - ESS News",
+        "pickups": 1,
+        "date": "2025-12-04",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "US: Trina Storage to deliver 1 GWh BESS; Samsung SDI lands $1.36B battery deal; BayWa r.e. secures funding for solar+storage - ESS News",
         "pickups": 1,
         "date": "2025-12-12",
@@ -376,14 +393,6 @@
         "representative_title": "Toki Power secures 300 MWh standalone BESS in Romania - ESS News",
         "pickups": 1,
         "date": "2025-12-12",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
-        "representative_title": "SMA launches new containerized medium-voltage substation for large-scale BESS and solar plants - ESS News",
-        "pickups": 1,
-        "date": "2025-12-04",
         "outlets": [
           "ESS News"
         ]
@@ -661,27 +670,11 @@
         ]
       },
       {
-        "representative_title": "LGE India Signs PPAs with Hinduja Renewables and Sunsure Energy to Procure 20.8 MWp Solar Power - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-03-26",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
         "representative_title": "Sunsure Energy Raises Rs. 606 Cr Debt from Aseem Infra, RBL Bank for Solar Expansion - Saur Energy",
         "pickups": 1,
         "date": "2026-03-17",
         "outlets": [
           "Saur Energy"
-        ]
-      },
-      {
-        "representative_title": "LG Electronics India signs 25-year solar power deal with Hinduja Renewables and Sunsure Energy; check details - Upstox",
-        "pickups": 1,
-        "date": "2026-03-25",
-        "outlets": [
-          "Upstox"
         ]
       },
       {
@@ -693,11 +686,43 @@
         ]
       },
       {
+        "representative_title": "China Huadian announces winners of 12 GWh energy storage tender as bidding prices rise from last year - ESS News",
+        "pickups": 1,
+        "date": "2026-03-11",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "Sunsure Energy, JAKSON Engineering ink solar PPA for green power supply - ET EnergyWorld",
         "pickups": 1,
         "date": "2026-03-20",
         "outlets": [
           "ET EnergyWorld"
+        ]
+      },
+      {
+        "representative_title": "LG Electronics India signs 25-year solar power deal with Hinduja Renewables and Sunsure Energy; check details - Upstox",
+        "pickups": 1,
+        "date": "2026-03-25",
+        "outlets": [
+          "Upstox"
+        ]
+      },
+      {
+        "representative_title": "JK Cement wins two limestone blocks, raises Muddapur grinding capacity to 4.5 MnTPA - ET Realty",
+        "pickups": 1,
+        "date": "2026-03-19",
+        "outlets": [
+          "ET Realty"
+        ]
+      },
+      {
+        "representative_title": "LGE India Signs PPAs with Hinduja Renewables and Sunsure Energy to Procure 20.8 MWp Solar Power - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-03-26",
+        "outlets": [
+          "Energetica India Magazine"
         ]
       },
       {
@@ -757,27 +782,11 @@
         ]
       },
       {
-        "representative_title": "China Huadian announces winners of 12 GWh energy storage tender as bidding prices rise from last year - ESS News",
-        "pickups": 1,
-        "date": "2026-03-11",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
         "representative_title": "Patel Engineering wins \u20b9910 crore Renukaji Dam contract from HPPCL - ET Infra",
         "pickups": 1,
         "date": "2026-03-20",
         "outlets": [
           "ET Infra"
-        ]
-      },
-      {
-        "representative_title": "Sunsure Advances Industrial Decarbonisation in Tamil Nadu; signs PPAs with Daeseung Autoparts & Ilgahng Automotive - ANI News",
-        "pickups": 1,
-        "date": "2026-03-06",
-        "outlets": [
-          "ANI News"
         ]
       },
       {
@@ -941,14 +950,6 @@
         ]
       },
       {
-        "representative_title": "Sunsure Energy Signs Solar Open-Access PPAs to Supply 30 MWp Power to Wonder Cement - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-04-08",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
         "representative_title": "Sunsure Energy Signs 3 Consecutive PPAs with Wonder Cement; Delivering 30 MWp Across Maharashtra & UP - PR Newswire",
         "pickups": 1,
         "date": "2026-04-07",
@@ -970,6 +971,14 @@
         "date": "2026-04-14",
         "outlets": [
           "ESS News"
+        ]
+      },
+      {
+        "representative_title": "Sunsure Energy Signs Solar Open-Access PPAs to Supply 30 MWp Power to Wonder Cement - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-04-08",
+        "outlets": [
+          "Energetica India Magazine"
         ]
       },
       {
@@ -1221,6 +1230,14 @@
         ]
       },
       {
+        "representative_title": "Suzlon Energy Rises 2% on Fresh 105 MW Order Win - Equitypandit",
+        "pickups": 1,
+        "date": "2026-06-30",
+        "outlets": [
+          "Equitypandit"
+        ]
+      },
+      {
         "representative_title": "Suzlon Secures First Commercial 5 MW Order - ESG News.earth",
         "pickups": 1,
         "date": "2026-06-30",
@@ -1253,11 +1270,11 @@
         ]
       },
       {
-        "representative_title": "Suzlon Energy Rises 2% on Fresh 105 MW Order Win - Equitypandit",
+        "representative_title": "Suzlon secures 400 MW wind project order from Tata Power - Renewable Watch",
         "pickups": 1,
-        "date": "2026-06-30",
+        "date": "2026-06-29",
         "outlets": [
-          "Equitypandit"
+          "Renewable Watch"
         ]
       },
       {
@@ -1266,14 +1283,6 @@
         "date": "2026-06-24",
         "outlets": [
           "scanx.trade"
-        ]
-      },
-      {
-        "representative_title": "Suzlon secures 400 MW wind project order from Tata Power - Renewable Watch",
-        "pickups": 1,
-        "date": "2026-06-29",
-        "outlets": [
-          "Renewable Watch"
         ]
       },
       {
@@ -2027,8 +2036,20 @@
     "articles": []
   },
   "features": {
-    "count": 347,
+    "count": 349,
     "articles": [
+      {
+        "title": "AGI Greenpac approves stakes in Sunsure solar and wind projects - Solarbytes",
+        "source": "Solarbytes",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeldsSkF4VUlIOUJTeFQtbjEta2Z2ZXBKQXYwR1dWaTB6N2NFeEI2dmFIQ1pGZDIwcmdqdjN6X0JyM0xrWk1QOEFhOUVhSHJGbURNVS1Ub2lhVWpqbTRRTGNrazA4UFhvRC1LSlFMUzdXaEdJSlYzbkVrcXdXNVd5eU96WG1kUENJSGpVX1BONWp5alQ5R0l2UjRXSlBkV1BDTkZRY2RzaUF4ZjZI?oc=5"
+      },
+      {
+        "title": "AGI Greenpac Approves INR 30 Crore Investment in Wind and Solar Projects to Increase Renewable Power Use - SolarQuarter",
+        "source": "SolarQuarter",
+        "date": "2026-12-25",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ1Y5UXJJYzh1QVVSWS1jMWdoQTVfY0g3RTFwb2Q0MnEyTzJpU2dKT3pBdXNIS0JoWjFJSkNDdjNfOENYX3dPMjZzb3BoemZ2X19CQk10LTVfLTJCZU5Fd1A3YWpRbno1QnNkNEo4Y0J5dzZKT0dweWt4NFVlSE5qNjZQZlQ4UWhRU1hkQVVOOTVPUERkWnpvNmh0NGdKVkJpd3VWTmxLM0NBbzZncnA1N0dsNDh3RjN2UmpyX1hjNWVFQ0tJMHd3RzFBZDliS0hXY194VDhOdXE?oc=5"
+      },
       {
         "title": "AGI Greenpac to Invest Up to \u20b930 Crore in Two Sunsure SPVs for Renewable Power | EquityBulls - Howl.link",
         "source": "Howl.link",
@@ -3884,16 +3905,16 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEZJSzVpdWZWcXZUOHp2UmxQbUl1NGtzTGkyay1URGUxR3gyVExpZ21EVDB5bUMtdnFRUk1qTVF5dks5SXBLODd3Sk1aTlNGQ0dFWXM1RU9PamNXNUVRTEhRUzF3Y2t0S1A1SlpQV1lqMjFLeTZTX0RWNWREOGNhRWh3YWsySm1LbVRXeU9IQ3BoY21PUGN0cG85d0NyQi15QTFubk1WV3QxenZCMDNjdGtVcWtVV2lE?oc=5"
       },
       {
-        "title": "HyperStrong connects 7.4 GWh of energy storage projects in Inner Mongolia - ESS News",
-        "source": "ESS News",
-        "date": "2026-01-08",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWER1LTFTbWNTZkZ2TllsOGtTR3N3OS1WU0Q5MGIzcHZKMklVZzlmTEQtYjd2M3NDa3RtSWtVLXdmbHg1cUpCcHBEeF95akFnU1FQa0k2QTR0dm1GZGdST0dDRmFLQm5JVlBjTExjWnlIbFRzb0tHaDJGWmhPejZJZnRaR2NZeGdlZ2dVS1ZubldKcnVFczBucWtqdTdhWUJDZ1BpaDZiUWJuTVFLWTdv?oc=5"
-      },
-      {
         "title": "French energy regulator on flexible grid connections, connection queue for battery storage - ESS News",
         "source": "ESS News",
         "date": "2026-01-08",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTW5XbFl3bW9aeFVndm9xRjB1NzBJLUk2aXQwT25WNEsxRmNXMkpBeEJ1RzlET0EzZjdOb1dBa0RsRFJVdjNRVWZxcTFNYkFlVkdhRl9XMUNjZ3ljY3YzRXV0Tko3aTJGRHlpbTgtSjhSWVdTU0FIdXlMcGV6ajE5NWo4bXhoYjVrZW1Qbmp1TDFTNUhNTVJHV0owQWtIcUVHbWQ1UFRaMEdwY3hPU1JXaHFvLXpDZDU5WElTQU1SeEZFdUtQ?oc=5"
+      },
+      {
+        "title": "HyperStrong connects 7.4 GWh of energy storage projects in Inner Mongolia - ESS News",
+        "source": "ESS News",
+        "date": "2026-01-08",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWER1LTFTbWNTZkZ2TllsOGtTR3N3OS1WU0Q5MGIzcHZKMklVZzlmTEQtYjd2M3NDa3RtSWtVLXdmbHg1cUpCcHBEeF95akFnU1FQa0k2QTR0dm1GZGdST0dDRmFLQm5JVlBjTExjWnlIbFRzb0tHaDJGWmhPejZJZnRaR2NZeGdlZ2dVS1ZubldKcnVFczBucWtqdTdhWUJDZ1BpaDZiUWJuTVFLWTdv?oc=5"
       },
       {
         "title": "India adds record 35GW+ solar PV in 2025 - PV Tech",
