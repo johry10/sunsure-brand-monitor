@@ -1,9 +1,9 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 668,
+  "total_articles": 669,
   "press_releases": {
-    "unique_count": 246,
-    "total_pickups": 319,
+    "unique_count": 247,
+    "total_pickups": 320,
     "avg_pickups_per_release": 1.3,
     "clusters": [
       {
@@ -82,15 +82,6 @@
         ]
       },
       {
-        "representative_title": "Suzlon bags 105 MW order from Sunsure Energy for newly launched S175 turbine - The Financial Express",
-        "pickups": 3,
-        "date": "2026-06-30",
-        "outlets": [
-          "Business Outreach Magazine",
-          "The Financial Express"
-        ]
-      },
-      {
         "representative_title": "Suzlon bags 105 MW wind energy project from Sunsure Energy - The Economic Times",
         "pickups": 3,
         "date": "2026-06-30",
@@ -98,6 +89,15 @@
           "BusinessLine",
           "Rediff Money",
           "The Economic Times"
+        ]
+      },
+      {
+        "representative_title": "Suzlon bags 105 MW order from Sunsure Energy for newly launched S175 turbine - The Financial Express",
+        "pickups": 3,
+        "date": "2026-06-30",
+        "outlets": [
+          "Business Outreach Magazine",
+          "The Financial Express"
         ]
       },
       {
@@ -246,20 +246,20 @@
         ]
       },
       {
-        "representative_title": "Suzlon wins 105-MW order from Sunsure Energy for new 5-MW wind turbine | Onshore Wind News - Renewables Now",
-        "pickups": 2,
-        "date": "2026-07-01",
-        "outlets": [
-          "Renewables Now"
-        ]
-      },
-      {
         "representative_title": "Multibagger renewable energy stock Suzlon Energy share price gains on 105 MW order win; do you own? - Livemint",
         "pickups": 2,
         "date": "2026-06-30",
         "outlets": [
           "Livemint",
           "Mint on MSN"
+        ]
+      },
+      {
+        "representative_title": "Suzlon wins 105-MW order from Sunsure Energy for new 5-MW wind turbine | Onshore Wind News - Renewables Now",
+        "pickups": 2,
+        "date": "2026-07-01",
+        "outlets": [
+          "Renewables Now"
         ]
       },
       {
@@ -366,17 +366,9 @@
         ]
       },
       {
-        "representative_title": "India\u2019s Oriana Power explores compact pumped storage for C&I customers, raises BESS target to 20 GWh by 2030 - ESS News",
+        "representative_title": "India\u2019s Trontek enters residential energy storage market with 1.4 kWh and 2.7 kWh lithium ion battery systems - ESS News",
         "pickups": 1,
-        "date": "2025-12-08",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
-        "representative_title": "SMA launches new containerized medium-voltage substation for large-scale BESS and solar plants - ESS News",
-        "pickups": 1,
-        "date": "2025-12-04",
+        "date": "2025-12-11",
         "outlets": [
           "ESS News"
         ]
@@ -398,19 +390,27 @@
         ]
       },
       {
+        "representative_title": "India\u2019s Oriana Power explores compact pumped storage for C&I customers, raises BESS target to 20 GWh by 2030 - ESS News",
+        "pickups": 1,
+        "date": "2025-12-08",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
+        "representative_title": "SMA launches new containerized medium-voltage substation for large-scale BESS and solar plants - ESS News",
+        "pickups": 1,
+        "date": "2025-12-04",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "THDC commissions Unit-3 of 1 GW pumped storage project in Tehri - pv magazine India",
         "pickups": 1,
         "date": "2025-12-11",
         "outlets": [
           "pv magazine India"
-        ]
-      },
-      {
-        "representative_title": "India\u2019s Trontek enters residential energy storage market with 1.4 kWh and 2.7 kWh lithium ion battery systems - ESS News",
-        "pickups": 1,
-        "date": "2025-12-11",
-        "outlets": [
-          "ESS News"
         ]
       },
       {
@@ -590,6 +590,14 @@
         ]
       },
       {
+        "representative_title": "Australia: Fox ESS partners with Origin to expand its virtual power plant offerings - ESS News",
+        "pickups": 1,
+        "date": "2026-02-13",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "XLRI records over 576 domestic offers in 2026 placements, 42.5% students secure PPOs - India Today",
         "pickups": 1,
         "date": "2026-02-11",
@@ -601,14 +609,6 @@
         "representative_title": "Indonesia to announce new government regulation to encourage BESS, hydrogen in remote locations - ESS News",
         "pickups": 1,
         "date": "2026-02-11",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
-        "representative_title": "Australia: Fox ESS partners with Origin to expand its virtual power plant offerings - ESS News",
-        "pickups": 1,
-        "date": "2026-02-13",
         "outlets": [
           "ESS News"
         ]
@@ -670,6 +670,14 @@
         ]
       },
       {
+        "representative_title": "LGE India Signs PPAs with Hinduja Renewables and Sunsure Energy to Procure 20.8 MWp Solar Power - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-03-26",
+        "outlets": [
+          "Energetica India Magazine"
+        ]
+      },
+      {
         "representative_title": "Sunsure Energy Raises Rs. 606 Cr Debt from Aseem Infra, RBL Bank for Solar Expansion - Saur Energy",
         "pickups": 1,
         "date": "2026-03-17",
@@ -678,19 +686,27 @@
         ]
       },
       {
+        "representative_title": "Sunsure secures US$65.6 million debt to fund 242MWp solar portfolio in India - PV Tech",
+        "pickups": 1,
+        "date": "2026-03-17",
+        "outlets": [
+          "PV Tech"
+        ]
+      },
+      {
         "representative_title": "Sunsure Energy signs solar PPAs with Daeseung Group firms in Tamil Nadu - ET Auto",
         "pickups": 1,
-        "date": "2026-03-07",
+        "date": "2026-03-08",
         "outlets": [
           "ET Auto"
         ]
       },
       {
-        "representative_title": "China Huadian announces winners of 12 GWh energy storage tender as bidding prices rise from last year - ESS News",
+        "representative_title": "Sunsure Secures Solar PPA with JAKSON Engineering for Powering UP Facilities - Saur Energy",
         "pickups": 1,
-        "date": "2026-03-11",
+        "date": "2026-03-20",
         "outlets": [
-          "ESS News"
+          "Saur Energy"
         ]
       },
       {
@@ -699,6 +715,22 @@
         "date": "2026-03-20",
         "outlets": [
           "ET EnergyWorld"
+        ]
+      },
+      {
+        "representative_title": "UltraTech Cement to Procure Captive Solar Power from Sunsure\u2019s 14 MW Project in Maharashtra - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-03-12",
+        "outlets": [
+          "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "China Huadian announces winners of 12 GWh energy storage tender as bidding prices rise from last year - ESS News",
+        "pickups": 1,
+        "date": "2026-03-11",
+        "outlets": [
+          "ESS News"
         ]
       },
       {
@@ -715,22 +747,6 @@
         "date": "2026-03-19",
         "outlets": [
           "ET Realty"
-        ]
-      },
-      {
-        "representative_title": "LGE India Signs PPAs with Hinduja Renewables and Sunsure Energy to Procure 20.8 MWp Solar Power - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-03-26",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
-        "representative_title": "UltraTech Cement to Procure Captive Solar Power from Sunsure\u2019s 14 MW Project in Maharashtra - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-03-12",
-        "outlets": [
-          "Energetica India Magazine"
         ]
       },
       {
@@ -763,14 +779,6 @@
         "date": "2026-03-20",
         "outlets": [
           "Renewables Now"
-        ]
-      },
-      {
-        "representative_title": "Sunsure secures US$65.6 million debt to fund 242MWp solar portfolio in India - PV Tech",
-        "pickups": 1,
-        "date": "2026-03-17",
-        "outlets": [
-          "PV Tech"
         ]
       },
       {
@@ -1590,6 +1598,14 @@
         ]
       },
       {
+        "representative_title": "Risen Energy signs Ukraine solar-plus-storage MoUs covering 200 MWh - ESS News",
+        "pickups": 1,
+        "date": "2026-08-18",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "Australia completes first solar-BESS hybrid dispatched as a single generator - Energy Storage - ESS News",
         "pickups": 1,
         "date": "2026-08-27",
@@ -1627,14 +1643,6 @@
         "date": "2026-08-03",
         "outlets": [
           "Yahoo Finance"
-        ]
-      },
-      {
-        "representative_title": "Risen Energy signs Ukraine solar-plus-storage MoUs covering 200 MWh - ESS News",
-        "pickups": 1,
-        "date": "2026-08-18",
-        "outlets": [
-          "ESS News"
         ]
       },
       {
@@ -1886,19 +1894,19 @@
         ]
       },
       {
-        "representative_title": "Top 15 Commercial Rooftop Solar Companies in India for 2027: Tata Power Solar, Roofsol, Mahindra Solarize, CleanMax and Fourth Partner Energy - GreentechLead",
-        "pickups": 1,
-        "date": "2026-11-14",
-        "outlets": [
-          "GreentechLead"
-        ]
-      },
-      {
         "representative_title": "Amazon announces new wind and solar contracts for India - energynews.pro",
         "pickups": 1,
         "date": "2026-11-18",
         "outlets": [
           "energynews.pro"
+        ]
+      },
+      {
+        "representative_title": "Top 15 Commercial Rooftop Solar Companies in India for 2027: Tata Power Solar, Roofsol, Mahindra Solarize, CleanMax and Fourth Partner Energy - GreentechLead",
+        "pickups": 1,
+        "date": "2026-11-14",
+        "outlets": [
+          "GreentechLead"
         ]
       },
       {
@@ -2699,16 +2707,16 @@
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2FhcmlMeFdFYS1RQlpyd05vcWwyVi02amxYcTJLSVpDODg3R3FHaThaQ0dLZDhPSGZ1UU5yaXFpVzZkT0thcHpGT1hnTUVBVkJLYzROZHVKeXlqMFMwc0hpX1BjelNEQkRuaC13UHBMU2V3V0FTMlJLcE5yNlBHaFkxeHVmbGs1dmN6VVFFUWc2d1FxdFdPenN4NEFmLUZDeHFj?oc=5"
       },
       {
-        "title": "Kajaria Ceramics to Invest Up to INR 12.15 Crore in Sunsure Solar Project for Captive Power - SolarQuarter",
-        "source": "SolarQuarter",
-        "date": "2026-09-07",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQenYxa09MZDVlYVBWdGo4aW9XQkdTa2hfVUNheWYybzZ5WmVkSlhtc3hsZ01lZ2E0Q3hqWWJad2NOMFRhVDhNanVCbHNOU3VGRFp4OV9RYXgzYUdKcXNCa3RBMGRPX2pzak1laGtvZkF3OXVWWlVpaHlqU2t5LTVCUzl4T0l0cENhcnhDeEFBbS10SC1fdHVmYkZXMWRrNjh4QTgtd2REeHhLTGRtam9PNkFXYmN4UnBHeXFXQ1llRTAwZ1RyQW9v?oc=5"
-      },
-      {
         "title": "UPERC Declines Transmission Land Compensation Claim, Cites Pending Civil Court Ownership Dispute In Uttar Pradesh - SolarQuarter",
         "source": "SolarQuarter",
         "date": "2026-09-07",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORlJpTmJPajFwWjhRQ0hkS2hSN0hYUDluTVRyWk9nUlZadlJQX0tmT3ZfRWxEOWktWUJTdTFiQUdId19PUnNQVXBibk5MQ2hNUkpyYUxNc3JiQ096aDFMUlVqSThkeWtlR0ZhLS1vVVlNbXdETGNtcjBNc2RJMWM0azQ0RXFTbVNNQUJ2bXlZbFRTNDhUbEJqVXRRT2t5LTlsdFJ5NlJVU3pyZDgwVnJTcXJVS1RHb2EtV2RyajFjWUYwY05GTV9yMElpWEdha2Q1bG9QU0N4SW5zdktYalpRZUl0TQ?oc=5"
+      },
+      {
+        "title": "Kajaria Ceramics to Invest Up to INR 12.15 Crore in Sunsure Solar Project for Captive Power - SolarQuarter",
+        "source": "SolarQuarter",
+        "date": "2026-09-07",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQenYxa09MZDVlYVBWdGo4aW9XQkdTa2hfVUNheWYybzZ5WmVkSlhtc3hsZ01lZ2E0Q3hqWWJad2NOMFRhVDhNanVCbHNOU3VGRFp4OV9RYXgzYUdKcXNCa3RBMGRPX2pzak1laGtvZkF3OXVWWlVpaHlqU2t5LTVCUzl4T0l0cENhcnhDeEFBbS10SC1fdHVmYkZXMWRrNjh4QTgtd2REeHhLTGRtam9PNkFXYmN4UnBHeXFXQ1llRTAwZ1RyQW9v?oc=5"
       },
       {
         "title": "SUNSURE ENERGY",
@@ -3371,7 +3379,7 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEZfaDN1RTNhUF8xVEFZTFJRYUt1aWdWNlphYW9QVGJmcXUzRmJSc2pNOC1kS3A4RWg2cGNmOE9GeUJIQTAzNmJySUx5ZVNuU19RSkpGWjVnc2M2VVFWbWZnX2tSVkJIRUNxenJjUjN4TC1xNGo3T0JUS2dhNzluREV3MV9KZUJlbmZNYUY0cEMzdzhj?oc=5"
       },
       {
-        "title": "Solar and storage to drive 86 GW US capacity surge in 2026 - ESS News",
+        "title": "Solar and storage to drive 86 GW US capacity surge in 2026 - Energy Storage - ESS News",
         "source": "ESS News",
         "date": "2026-04-29",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd0NFMW1oTmtWWWNseWlWSTVKV2VTM1NPY21iRTEycXhPSVV4Vkc5bW9JOV9PUEFlNmxndWVxS19Md2ExY19wcktzN2R6TjUyUnlnM1ZvTTdOM2VWS242MzRabzdiR3VGclF0OGJyZmNsbHQ4bkRNT0ttcUNPVkxZZHlOT08ycWR5a3RONDNFQmtCenQwVDN3QVBxNA?oc=5"
@@ -3425,6 +3433,12 @@
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORmwxbmJxZHR5ZFUwSnQ5T29sRm9oTm96Y1JiV1pVSzBfZ0J5S1RHZ2s0VUVxUnhNeXZmZHpJajVpeDFRbTZ6alpoZXgyajE4MUVkVjlWQzhtbzFlMXFlX3kzYVJkdHFSbTAyRFZQaGVYYmNMQTBFeHA3M0xPa3kyXzhWN2Y2QmJhQzZiejVhNjdLUHNnbDJLUE1va1RMYlVUODB3YmdJU085TndjTDJZNXhheEItOTlPS2RKaXQ1VXh0dnV4Tm9SbS1oV1AzUQ?oc=5"
       },
       {
+        "title": "Vikram Solar crosses 10 GW global deployment milestone - Construction Week India",
+        "source": "Construction Week India",
+        "date": "2026-04-14",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzRkNlpvVE81T1N3MHV0cmplcm5ZaTQ4bklpdm4tVHdFS2NBY3hVQjBGYXdSMWJiZkNHM2MtYmw0VHFnQWZaekhtdnBtVkZtTGlqclU1YjFINUo1RHFHcjdyMGw2T1NYeVItN1dwaWtJZ01kZnV5ZUxUQ2ItSlM5TlVSOF9VOVZFcTlqY0pTY0N2VnEwLXNSdEpqajdUdw?oc=5"
+      },
+      {
         "title": "LG Electronics India shares rally 8% as shareholder lock-in period ends; what investors need to know - Upstox",
         "source": "Upstox",
         "date": "2026-04-14",
@@ -3435,12 +3449,6 @@
         "source": "ESS News",
         "date": "2026-04-14",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkJKWE1QMEhjWUlIZXJWUE1sZ2s0U2xyUV9QQWVJSk5wc3NIWEJXazFZQndTal8wMlFvcTZ1T0h5cU9HYzlYRVVZNXBES3V2SVFFVkZhQkt5ZmJucEVHbUQzTmxGcmh3YzRtWEJ0c0xOcnV1MVJ3N0RycjEtR2ttZ1hXWXJuaWg5T002RTFKMFNtOFRPSEd3TWJuX0duN3NJS3JjMGJ0MHpLdDQ?oc=5"
-      },
-      {
-        "title": "Vikram Solar crosses 10 GW global deployment milestone - Construction Week India",
-        "source": "Construction Week India",
-        "date": "2026-04-14",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzRkNlpvVE81T1N3MHV0cmplcm5ZaTQ4bklpdm4tVHdFS2NBY3hVQjBGYXdSMWJiZkNHM2MtYmw0VHFnQWZaekhtdnBtVkZtTGlqclU1YjFINUo1RHFHcjdyMGw2T1NYeVItN1dwaWtJZ01kZnV5ZUxUQ2ItSlM5TlVSOF9VOVZFcTlqY0pTY0N2VnEwLXNSdEpqajdUdw?oc=5"
       },
       {
         "title": "CATL invests $600 million in Chinese data center power business - ESS News",
@@ -3680,7 +3688,7 @@
         "title": "XLRI Achieves 100% Placement for 2024-26 Batch; Highest Package Hits Rs 1.1 Crore - The Avenue Mail",
         "source": "The Avenue Mail",
         "date": "2026-02-10",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDJHQjhNNTh4OUF5bW4tN19jekJuT0VGNEdfYnFMS3JNbzdyeXhTZWx1Ml9PVmQ1NlgyanNLaXlUMlVySzA0dzhibHlnb0dGdWNVUmxTVzM0STctbXpWMzktRE5RLU9XNEJKNUdTdTRwSlpvMzM2RUVMUnkyb3ZQcl9ubW05RUxkMTJDQjVn?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDJHQjhNNTh4OUF5bW4tN19jekJuT0VGNEdfYnFMS3JNbzdyeXhTZWx1Ml9PVmQ1NlgyanNLaXlUMlVySzA0dzhibHlnb0dGdWNVUmxTVzM0STctbXpWMzktRE5RLU9XNEJKNUdTdTRwSlpvMzM2RUVMUnkyb3ZQcl9ubW05RUxkMTJDQjVn0gGTAUFVX3lxTFBUSmlmMGVpaXZ4NXJqQWVINldwaHFSd2FsRW4tQnFOSHV5b05RbTRJbFJwaExpazBIdWxyZHUtYTV4UnNEUmFHbkJuZFFqUzFmaFZTR2FidkJueDF3LU1wVnJESktTSEpRdlJ1SzM2SG1UcDN2SVJHN1liTFM4aFpUTXhwbHl0a0c3dlNNRGVyaHIzdw?oc=5"
       },
       {
         "title": "ESAB India Reports Q3FY26 Results with Revenue of Rs 37,990 Lakhs and Declares Second Interim Dividend - scanx.trade",
@@ -4007,16 +4015,16 @@
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa25YWUdvZEJacWxGU2V1YzlZTmFmUjBsNUtKS05OZ2pBNHA0N0plTHRyMHFZTHJia3kyVzY0MG1BMERGSDJ2eTVSUGthb2hTTk1qY040amEzY0RzcVo5eG9GeDBtNERkNExoSHRjSTF0T3c4U2tlVEcxdk9lSnpXVklYSU9UODBEWG13TWc1WDI2Sm1NY1h4NjFaWVozNEVTejJRRg?oc=5"
       },
       {
-        "title": "More than 3 GW of pumped hydro storage advances in India - ESS News",
-        "source": "ESS News",
-        "date": "2025-12-17",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1BGOWsxSjdwTE5HMllpYTBXdEhqVGVESmtFelpVV0pqWi03RmxFZmtJM0JqdHU5Szl6VzczUjhyVGdTUTBQVnNyNzk4ejNaWjlHaS1tS0d3aF9nVnNnbzZzMVFJOE1IMDczZFZXX3djVDRndHNfYklnQzQ0a0xBbHJkOEdRbEM0MjB3b28zYTJYTDJkNGdSVA?oc=5"
-      },
-      {
         "title": "Bulgarian tender awards more than 4 GWh of energy storage capacity across 31 projects - ESS News",
         "source": "ESS News",
         "date": "2025-12-17",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQXg5UE4tdzM2SlE0c0d3c3dBUVItaHVDaHhEMFJPSjBmVWJ0VkdFVWVLcjVPdGFaZmV3UDZ0MFhlY0JLeThxZFlWSk9aRlljNmpJQWg5UlRsOXNiN2NFRmpyZlE0a0MwR25xbTlJTGxfZGtGbnhBcXZ0Z2RpOEIxaFJIVDFZcmdIUU9PcVdVUmtrNUZsVmpNaEFPYUdtTnM5bUVQcnppSFJlOGNwXy1VWkRvQWt0NDE4SzlaRHFxQQ?oc=5"
+      },
+      {
+        "title": "More than 3 GW of pumped hydro storage advances in India - ESS News",
+        "source": "ESS News",
+        "date": "2025-12-17",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1BGOWsxSjdwTE5HMllpYTBXdEhqVGVESmtFelpVV0pqWi03RmxFZmtJM0JqdHU5Szl6VzczUjhyVGdTUTBQVnNyNzk4ejNaWjlHaS1tS0d3aF9nVnNnbzZzMVFJOE1IMDczZFZXX3djVDRndHNfYklnQzQ0a0xBbHJkOEdRbEM0MjB3b28zYTJYTDJkNGdSVA?oc=5"
       },
       {
         "title": "Hithium pushes into long-duration storage and AI data centres with 1,300Ah cell, 6.9 MW/55.2 MWh system, and lithium-sodium hybrid - Energy Storage - ESS News",
