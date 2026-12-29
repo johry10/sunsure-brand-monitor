@@ -1,9 +1,9 @@
 {
   "fy_label": "FY26 (Apr 2025 \u2013 Mar 2026)",
-  "total_articles": 669,
+  "total_articles": 672,
   "press_releases": {
-    "unique_count": 247,
-    "total_pickups": 320,
+    "unique_count": 248,
+    "total_pickups": 321,
     "avg_pickups_per_release": 1.3,
     "clusters": [
       {
@@ -374,6 +374,22 @@
         ]
       },
       {
+        "representative_title": "THDC commissions Unit-3 of 1 GW pumped storage project in Tehri - pv magazine India",
+        "pickups": 1,
+        "date": "2025-12-11",
+        "outlets": [
+          "pv magazine India"
+        ]
+      },
+      {
+        "representative_title": "SMA launches new containerized medium-voltage substation for large-scale BESS and solar plants - ESS News",
+        "pickups": 1,
+        "date": "2025-12-04",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
         "representative_title": "US: Trina Storage to deliver 1 GWh BESS; Samsung SDI lands $1.36B battery deal; BayWa r.e. secures funding for solar+storage - ESS News",
         "pickups": 1,
         "date": "2025-12-12",
@@ -395,22 +411,6 @@
         "date": "2025-12-08",
         "outlets": [
           "ESS News"
-        ]
-      },
-      {
-        "representative_title": "SMA launches new containerized medium-voltage substation for large-scale BESS and solar plants - ESS News",
-        "pickups": 1,
-        "date": "2025-12-04",
-        "outlets": [
-          "ESS News"
-        ]
-      },
-      {
-        "representative_title": "THDC commissions Unit-3 of 1 GW pumped storage project in Tehri - pv magazine India",
-        "pickups": 1,
-        "date": "2025-12-11",
-        "outlets": [
-          "pv magazine India"
         ]
       },
       {
@@ -686,14 +686,6 @@
         ]
       },
       {
-        "representative_title": "Sunsure secures US$65.6 million debt to fund 242MWp solar portfolio in India - PV Tech",
-        "pickups": 1,
-        "date": "2026-03-17",
-        "outlets": [
-          "PV Tech"
-        ]
-      },
-      {
         "representative_title": "Sunsure Energy signs solar PPAs with Daeseung Group firms in Tamil Nadu - ET Auto",
         "pickups": 1,
         "date": "2026-03-07",
@@ -723,6 +715,14 @@
         "date": "2026-03-12",
         "outlets": [
           "Energetica India Magazine"
+        ]
+      },
+      {
+        "representative_title": "Sunsure secures US$65.6 million debt to fund 242MWp solar portfolio in India - PV Tech",
+        "pickups": 1,
+        "date": "2026-03-17",
+        "outlets": [
+          "PV Tech"
         ]
       },
       {
@@ -958,11 +958,35 @@
         ]
       },
       {
+        "representative_title": "Sunsure Energy Signs Three Solar PPAs With Wonder Cement for RE Supply - Saur Energy",
+        "pickups": 1,
+        "date": "2026-04-07",
+        "outlets": [
+          "Saur Energy"
+        ]
+      },
+      {
+        "representative_title": "Sunsure Energy Signs Solar Open-Access PPAs to Supply 30 MWp Power to Wonder Cement - Energetica India Magazine",
+        "pickups": 1,
+        "date": "2026-04-08",
+        "outlets": [
+          "Energetica India Magazine"
+        ]
+      },
+      {
         "representative_title": "Sunsure Energy Signs 3 Consecutive PPAs with Wonder Cement; Delivering 30 MWp Across Maharashtra & UP - PR Newswire",
         "pickups": 1,
         "date": "2026-04-07",
         "outlets": [
           "PR Newswire"
+        ]
+      },
+      {
+        "representative_title": "Wonder Cement to Procure 30 MW from Sunsure\u2019s Solar Projects - Mercomindia.com",
+        "pickups": 1,
+        "date": "2026-04-08",
+        "outlets": [
+          "Mercomindia.com"
         ]
       },
       {
@@ -979,22 +1003,6 @@
         "date": "2026-04-14",
         "outlets": [
           "ESS News"
-        ]
-      },
-      {
-        "representative_title": "Sunsure Energy Signs Solar Open-Access PPAs to Supply 30 MWp Power to Wonder Cement - Energetica India Magazine",
-        "pickups": 1,
-        "date": "2026-04-08",
-        "outlets": [
-          "Energetica India Magazine"
-        ]
-      },
-      {
-        "representative_title": "Wonder Cement to Procure 30 MW from Sunsure\u2019s Solar Projects - Mercomindia.com",
-        "pickups": 1,
-        "date": "2026-04-08",
-        "outlets": [
-          "Mercomindia.com"
         ]
       },
       {
@@ -1067,14 +1075,6 @@
         "date": "2026-04-28",
         "outlets": [
           "pv magazine India"
-        ]
-      },
-      {
-        "representative_title": "Sunsure Energy Signs Three Solar PPAs With Wonder Cement for RE Supply - Saur Energy",
-        "pickups": 1,
-        "date": "2026-04-07",
-        "outlets": [
-          "Saur Energy"
         ]
       },
       {
@@ -1566,14 +1566,6 @@
         ]
       },
       {
-        "representative_title": "SPR Auto Technologies to acquire minor stake in Sunsure Solarpark - Business Standard",
-        "pickups": 1,
-        "date": "2026-08-26",
-        "outlets": [
-          "Business Standard"
-        ]
-      },
-      {
         "representative_title": "Suzlon secures 250 MW wind order from Torrent Group - Renewable Watch",
         "pickups": 1,
         "date": "2026-08-25",
@@ -1611,6 +1603,14 @@
         "date": "2026-08-27",
         "outlets": [
           "ESS News"
+        ]
+      },
+      {
+        "representative_title": "SPR Auto Technologies to acquire minor stake in Sunsure Solarpark - Business Standard",
+        "pickups": 1,
+        "date": "2026-08-26",
+        "outlets": [
+          "Business Standard"
         ]
       },
       {
@@ -1702,9 +1702,9 @@
         ]
       },
       {
-        "representative_title": "Qualitas Energy acquires Cero Generation\u2019s solar-plus-storage platform from Macquarie - ESS News",
+        "representative_title": "India may commission 45-50 GWh of BESS in fiscal 2027, 2028 - ESS News",
         "pickups": 1,
-        "date": "2026-09-08",
+        "date": "2026-09-29",
         "outlets": [
           "ESS News"
         ]
@@ -1721,6 +1721,14 @@
         "representative_title": "Jupiter Power secures $1.4 billion in financing for 1.5 GW energy storage portfolio - ESS News",
         "pickups": 1,
         "date": "2026-09-17",
+        "outlets": [
+          "ESS News"
+        ]
+      },
+      {
+        "representative_title": "Qualitas Energy acquires Cero Generation\u2019s solar-plus-storage platform from Macquarie - ESS News",
+        "pickups": 1,
+        "date": "2026-09-08",
         "outlets": [
           "ESS News"
         ]
@@ -1806,6 +1814,14 @@
         ]
       },
       {
+        "representative_title": "Sunsure Energy signs PPA with Evonith Steel for 30 MWp of solar capacity - pv magazine India",
+        "pickups": 1,
+        "date": "2026-10-12",
+        "outlets": [
+          "pv magazine India"
+        ]
+      },
+      {
         "representative_title": "Rajasthan: Sunsure Energy Signs 21 MWp Group Captive PPA With SPR Auto, SPR Takahata - Saur Energy",
         "pickups": 1,
         "date": "2026-10-22",
@@ -1835,14 +1851,6 @@
         "date": "2026-10-12",
         "outlets": [
           "Manufacturing Today India"
-        ]
-      },
-      {
-        "representative_title": "Sunsure Energy signs PPA with Evonith Steel for 30 MWp of solar capacity - pv magazine India",
-        "pickups": 1,
-        "date": "2026-10-12",
-        "outlets": [
-          "pv magazine India"
         ]
       },
       {
@@ -2044,8 +2052,14 @@
     "articles": []
   },
   "features": {
-    "count": 349,
+    "count": 351,
     "articles": [
+      {
+        "title": "Suzlon FY26 net profit jumps 53% to \u20b93,163 crore - scanx.trade",
+        "source": "scanx.trade",
+        "date": "2026-12-26",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRk9XN1RLQlZxa0RLNHJTSUFCdGtOVVd3QkxmLW0xaW1aSkxQRWRfSmxYcXpwUS1WZm8wbFVwYU5zZHZvcW1TdWM2VncyUG5XMFl6WDJaekNWR0swLVZxeTdBQWE5NG5nZVJxX3dGOTA5WEVHMDhRVjdSRUIxRjhWQ2xBOGd5WHNFZFJ1ZTA0bGhFejdUOXg1MXpRTHE4cUFkWGlta0JlZXZ0YjhzSjA5dDRTX2UwUG5XaldJS3BCS3J2cUYzT3dvTHdzVlluRHpObXpselRn?oc=5"
+      },
       {
         "title": "AGI Greenpac approves stakes in Sunsure solar and wind projects - Solarbytes",
         "source": "Solarbytes",
@@ -2075,12 +2089,6 @@
         "source": "EquityBulls",
         "date": "2026-12-23",
         "url": "https://www.equitybulls.com/news/381154/agi-greenpac-invest-up-30-crore-two-sunsure"
-      },
-      {
-        "title": "Suzlon FY26 net profit jumps 53% to \u20b93,163 crore - scanx.trade",
-        "source": "scanx.trade",
-        "date": "2026-12-22",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRk9XN1RLQlZxa0RLNHJTSUFCdGtOVVd3QkxmLW0xaW1aSkxQRWRfSmxYcXpwUS1WZm8wbFVwYU5zZHZvcW1TdWM2VncyUG5XMFl6WDJaekNWR0swLVZxeTdBQWE5NG5nZVJxX3dGOTA5WEVHMDhRVjdSRUIxRjhWQ2xBOGd5WHNFZFJ1ZTA0bGhFejdUOXg1MXpRTHE4cUFkWGlta0JlZXZ0YjhzSjA5dDRTX2UwUG5XaldJS3BCS3J2cUYzT3dvTHdzVlluRHpObXpselRn?oc=5"
       },
       {
         "title": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order - scanx.trade",
@@ -2185,16 +2193,16 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1dMakxfVm9CWkVpTUhoNkhJY25yWXo0UnE2V0k3LTdJcGduai03d0xrZFV0bmQyMVZUYmY4OHh0cnJpNW8tQ2QySHliU0ZzSHRrZFR6VTlpNlhMMnJRSWRGT2EzZUJ6N3dLM2JEQkVCd3dQb3VWX2x5cjBYZlVhaEsxNEdRMldza3M5azJyeXRLSm1COXlpd1NrZFlLNlRDUnA3eXJwcw?oc=5"
       },
       {
-        "title": "Amazon invests in renewable PPAs in Malaysia and India - Developing Telecoms",
-        "source": "Developing Telecoms",
-        "date": "2026-12-07",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzZYTDE4Q1daXzJZMUxna0Y3OEwwRTFPWHlMQ25kSzRYY2lRSWxXUGhBSUNTUl9Ba1o5b1BMSlpTRXByRk9yY25YY2hmZ2ZQX29CUk1GcFBvaWdkQk15alF2SHhZaTZGNFd1U08yNW80X3RxdWxQYTJ5OG1fc0FoRkcxc2pSbmJQRl9MZ19XVGp4cWZOWGpKeUFlX29zTG1qMUY2TXlDUDFoQ3V6X0lVWEdZVF9yQjZBMDc2XzkxUE9UeEVrZzNoUUtEOXpUMUZMN3dN?oc=5"
-      },
-      {
         "title": "SPR Auto Technologies to hold analyst meets with Blackrock on Dec 10 - scanx.trade",
         "source": "scanx.trade",
         "date": "2026-12-07",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbkw3NzRMbXZNcjJkTUE0NS1JQzd3ZTZYaEJyemgtVHVKdEItVVhkTTFSNU1MUW9xX0tLWjNLTjBWMzd5OWJWWXBrVDZ0VUxmMmF1bEVoMHNFeGdBY2VrdGs3cDVSeUpVVGJLekpiMjJtMEtFNGhTeVc5dDZMQ2JwQVBkOXhsakxDTDJoWUtROU95NDB5SzVQM1d0THFvZFVEWjA5aW9rT1dtelcxSk5VamRDV0c?oc=5"
+      },
+      {
+        "title": "Amazon invests in renewable PPAs in Malaysia and India - Developing Telecoms",
+        "source": "Developing Telecoms",
+        "date": "2026-12-07",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzZYTDE4Q1daXzJZMUxna0Y3OEwwRTFPWHlMQ25kSzRYY2lRSWxXUGhBSUNTUl9Ba1o5b1BMSlpTRXByRk9yY25YY2hmZ2ZQX29CUk1GcFBvaWdkQk15alF2SHhZaTZGNFd1U08yNW80X3RxdWxQYTJ5OG1fc0FoRkcxc2pSbmJQRl9MZ19XVGp4cWZOWGpKeUFlX29zTG1qMUY2TXlDUDFoQ3V6X0lVWEdZVF9yQjZBMDc2XzkxUE9UeEVrZzNoUUtEOXpUMUZMN3dN?oc=5"
       },
       {
         "title": "Bridge Data Centres adopts water reclamation and renewable energy in Johor - ET Datacenters",
@@ -3688,7 +3696,7 @@
         "title": "XLRI Achieves 100% Placement for 2024-26 Batch; Highest Package Hits Rs 1.1 Crore - The Avenue Mail",
         "source": "The Avenue Mail",
         "date": "2026-02-10",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDJHQjhNNTh4OUF5bW4tN19jekJuT0VGNEdfYnFMS3JNbzdyeXhTZWx1Ml9PVmQ1NlgyanNLaXlUMlVySzA0dzhibHlnb0dGdWNVUmxTVzM0STctbXpWMzktRE5RLU9XNEJKNUdTdTRwSlpvMzM2RUVMUnkyb3ZQcl9ubW05RUxkMTJDQjVn?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDJHQjhNNTh4OUF5bW4tN19jekJuT0VGNEdfYnFMS3JNbzdyeXhTZWx1Ml9PVmQ1NlgyanNLaXlUMlVySzA0dzhibHlnb0dGdWNVUmxTVzM0STctbXpWMzktRE5RLU9XNEJKNUdTdTRwSlpvMzM2RUVMUnkyb3ZQcl9ubW05RUxkMTJDQjVn0gGTAUFVX3lxTFBUSmlmMGVpaXZ4NXJqQWVINldwaHFSd2FsRW4tQnFOSHV5b05RbTRJbFJwaExpazBIdWxyZHUtYTV4UnNEUmFHbkJuZFFqUzFmaFZTR2FidkJueDF3LU1wVnJESktTSEpRdlJ1SzM2SG1UcDN2SVJHN1liTFM4aFpUTXhwbHl0a0c3dlNNRGVyaHIzdw?oc=5"
       },
       {
         "title": "ESAB India Reports Q3FY26 Results with Revenue of Rs 37,990 Lakhs and Declares Second Interim Dividend - scanx.trade",
@@ -3781,16 +3789,16 @@
         "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPczlLQ0tUNGg2RC11YVZVSEFpX284dGZLZkNtTG9lRVlZa2RFaHdMakdfSEZhazM0MFBLMEJoNzFKSk5IZVBBT1VpMzQ2OGlRTTQ2dDAwWElpZEVSbDREWUhjellPLTFxNmpGRjVUY0pRaE9qTHNYMGhtTHRLQmJOWklKd1hBUlZsTHQ4V2RLaDdKSXE5VkIzdzJWX0s0QkkxbS1HbHl5TVk0d01aM3lwR195TFpIM3ZyNjA2V0N2c19OVzZfampCNmlOVnZQckJrclA1UDMzTERTS1RmM1dlYVhJOTVRUGJBS2ctZk1HaXAtUTgycndTem5scHdONWfSAYQCQVVfeXFMTWE2MzhxbFR1SjR6Ni1iN2c2VUYxZ2lXbm40alNseTZfRWtrZGF6ZUc3SkstWTBfTVg3ZGtrWnlkYjF1TFM4NDU5SXFDc2pxcmJsRS1kYTNMTnlJREdRZW5tZF9Xd0FvU0dDcW9OSzdKNm84S3ZRZ2ljMXJVYU1pMENwc1E0Ml9zQ0pQVHkyWlRsLUFTYkxXSkJOTnE1T0tJNXlnaDNWN2k3a2N3VDdLeTV3STZNTkoxSTRBRnliVnBoQkJZS3VYM1o1SzdJVkRab3JWM2JWZ21uU2xlTDk1cjlvQUEzVF9DMjZVMi1jbE9nZXh3d2VDRlhtYW5IVmwwZ2o3OUc?oc=5"
       },
       {
-        "title": "Sunsure Energy Starts Supplying Solar Power to Max Healthcare\u2019s Super Speciality Hospital in Noida - Energetica India Magazine",
-        "source": "Energetica India Magazine",
-        "date": "2026-01-30",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSlgwUkktOHVWZGtXcVlTNzQ4R0JfZkpyY3BGQ3ZtWGllbldzUTZXd25zRkhFTktPSnptVnlaZHNTd2RiWDJOZ0ZIRThHVEt0YVZRRlJ1Q0I4T29iM2gyUzJlXzlrcnU2V2pBTHhkdFZINGNlYUhPNVlSZGRBcFZEQ05nV3dVaTJUaE1kMFUtbUFqUTE4dU9GTjBVRFpYeTB2VDVTTlJjRFg2eklVekt5TDN6WkY4V1ZBbDJkLW40TUZMZnZFcXU5TGJqRjl3aFk?oc=5"
-      },
-      {
         "title": "COVER STORY: India\u2019s Battery Energy Storage Ambition Faces A Reality Check - Saur Energy",
         "source": "Saur Energy",
         "date": "2026-01-30",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSW9BMnJuU3dFME1Ed1VodFZZVjlfLWQ1ZllJUFp3VFpQaW00eTFLdjY3clBrWWp2TDJodWZpMlVLTlJKWDNSMmx5aHhMRVVQZmZIMmkyeVh6SkY4WDgxc2E5TDZPd05FTUU3MzdQRElNOUN3SFFkUDNkNmNsZUNvZ1czbkVDa2pRM1FMaUg2blYzcXppRzQ0aXZlV2xNV3VyQTlETW9tOVY4UzdQZEVJ?oc=5"
+      },
+      {
+        "title": "Sunsure Energy Starts Supplying Solar Power to Max Healthcare\u2019s Super Speciality Hospital in Noida - Energetica India Magazine",
+        "source": "Energetica India Magazine",
+        "date": "2026-01-30",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSlgwUkktOHVWZGtXcVlTNzQ4R0JfZkpyY3BGQ3ZtWGllbldzUTZXd25zRkhFTktPSnptVnlaZHNTd2RiWDJOZ0ZIRThHVEt0YVZRRlJ1Q0I4T29iM2gyUzJlXzlrcnU2V2pBTHhkdFZINGNlYUhPNVlSZGRBcFZEQ05nV3dVaTJUaE1kMFUtbUFqUTE4dU9GTjBVRFpYeTB2VDVTTlJjRFg2eklVekt5TDN6WkY4V1ZBbDJkLW40TUZMZnZFcXU5TGJqRjl3aFk?oc=5"
       },
       {
         "title": "Testing fault at 100 MW battery disrupts Estonia\u2013Finland power link - ESS News",
@@ -3877,6 +3885,12 @@
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUGZyVEw0bHN3SG4tcnc2VjVzLXNYTnFYRElVYzFpUVVuM0t4QzVnSWE5MmtYc1R0bS1mZUJkY3lyRDAxb1VyamFLLXpMcURXVHdmb1NSeWpSRjNJdzZ0ME5XVnBjcHhNdENieEFyVWF3cGR6WTdadldJLXBScUptaTVRcVQzdzlpNEVrWkZIUklReXJ4Q3NYWEpSMVhMZk5KVFZKRnZkSTBTM0IzSlBBMzA3MVBwU3c?oc=5"
       },
       {
+        "title": "Masdar reaches financial close for grid-scale solar-plus-storage plays in Oman, Uzbekistan - ESS News",
+        "source": "ESS News",
+        "date": "2026-01-19",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbkhpM2RvOWJOTW4zbGZIcmplcTJGWFFnaFJzYkV6YTBsOWFmd0JtRm5PVHVTRjh4aUJlQ2JzdFBOOVFRbXBST1lIa1psSjZCUmctTDhCQ0ZYeGFtbWVaTjc5ZmFlc2JGT3RKaWhVYnlGRVZDRzNaOUhpSFZPU0Jid2FKeVZuUUhpVmFLWEtObHlQSW1iT2dXd3M4QWEtMDZVZmtaUzYyN0xtYXRINU5KUm5R?oc=5"
+      },
+      {
         "title": "Suzlon appoints Paulo Soares as President to accelerate Europe business - suzlon.com",
         "source": "suzlon.com",
         "date": "2026-01-19",
@@ -3905,6 +3919,12 @@
         "source": "ESS News",
         "date": "2026-01-15",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDNLN0xIUm9hdG5CZ2UweE16bEVWcXJORDQzYkd0WXJhMktEczVRTnh4aXlOUmdILVY0SFNZWkljVmNqNjF3YXdEZ0Itbm5QcUtjdWZmSUFKOVAycExEcm1LbWlSVHBXOG01V1ZmT0xHUWE3eGdlTEx6ZHVPRnVQNUxkdFdLTm9ZNFFHbWpEeklQTVEzTG4yN2N1RWdqdE1PLTJyZFljTnZNOFllZ0lHd0ZVVlJmT1Rh?oc=5"
+      },
+      {
+        "title": "Ola Electric unveils first fully made-in-India residential battery storage system - ESS News",
+        "source": "ESS News",
+        "date": "2026-01-12",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa0l0dXNkRlZRdzQ5b1hxLVBUQTJtRWdEaXNCbmxNLWRXb1poVG1oREQ5YllkUjhMSGt5N3F0SXVWaEpyWDkxbEt2OEw2WUZWX2pTOEh0WlE3cFVvcTlna3ZmYVozQmZvU1p6Q1lOVExQUXZNSzlfdVd6QTN2bzNNMi1iQnNST2t4NXNRbVpGZTdnSzFZSmFpb3kwb2Y0dUYwQTh6QVR2YTBaelRmbjR0aXF6dF8yZmpWbVk1d3JzREVTWDQ?oc=5"
       },
       {
         "title": "China\u2019s connects the world\u2019s first GWh-scale supercapacitor-energy storage project - ESS News",
